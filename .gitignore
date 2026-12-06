@@ -1,0 +1,24 @@
+# Python and virtual environments
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+.env
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Large raw and interim data files
+data/raw/*.csv
+data/raw/*.json
+data/interim/*.csv
+
+# Office and Power BI temporary lock files
+*.pbix.tmp
+~$*.xlsx
