@@ -4686,7 +4686,7 @@ AppID,Name,Release date,Estimated owners,Peak CCU,Price,Metacritic score,Positiv
 2287500,White Wolf - Treasure Hunter,"Apr 13, 2023",0 - 20000,0,1.99,0,0,1,0,AXR-STUDIOS,AXR-STUDIOS,"Action,Adventure,Strategy",2023-04-13,2023,4,0,20000,10000.0,True,False,1,,False,False,True
 3047430,Men against Lizards,"Nov 1, 2024",0 - 20000,0,1.19,0,140,10,0,VICTORIA Games,VICTORIA Games,Adventure,2024-11-01,2024,11,0,20000,10000.0,True,False,150,0.9333333333333333,False,False,True
 2438780,Mythic Battlegrounds: Demonic Siege,"Apr 4, 2025",0 - 20000,1,9.74,0,55,12,0,DochiGames,DochiGames,"Indie,Strategy",2025-04-04,2025,4,0,20000,10000.0,True,False,67,0.8208955223880597,False,False,True
-1847290,Lichkeeper,"Apr 24, 2023",0 - 0,0,0.0,0,0,0,0,Anodomani,,"Adventure,Casual,Indie,Early Access",2023-04-24,2023,4,0,0,0.0,False,True,0,,False,False,True
+1847290,Lichkeeper,"Apr 24, 2023",0 - 0,0,0.0,0,0,0,0,Anodomani,None,"Adventure,Casual,Indie,Early Access",2023-04-24,2023,4,0,0,0.0,False,True,0,,False,False,True
 2380360,MathLand,"May 10, 2023",20000 - 50000,0,4.79,0,5,2,0,Didactoons Games,Artax Games,Adventure,2023-05-10,2023,5,20000,50000,35000.0,True,False,7,,False,False,True
 3107250,Szikra,"Aug 20, 2024",0 - 20000,0,0.0,0,0,0,0,Imre Pap,Imre Pap,"Adventure,Casual,Indie,Free To Play",2024-08-20,2024,8,0,20000,10000.0,True,True,0,,False,False,True
 3459700,Significant,"Feb 5, 2025",0 - 20000,0,34.99,0,2,0,0,Significant,Significant,"Casual,RPG",2025-02-05,2025,2,0,20000,10000.0,True,False,2,,False,False,True
@@ -4846,7 +4846,7 @@ AppID,Name,Release date,Estimated owners,Peak CCU,Price,Metacritic score,Positiv
 2990330,Top Shot,"Jul 11, 2024",0 - 20000,0,2.99,0,0,0,0,Marcin Rycyk,Marcin Rycyk,"Action,Adventure,Casual,Indie,RPG",2024-07-11,2024,7,0,20000,10000.0,True,False,0,,False,False,True
 4134640,A Date With Yuika,"Nov 26, 2025",0 - 0,0,5.99,0,0,0,0,Feeling Potion,Feeling Potion,"Adventure,Casual",2025-11-26,2025,11,0,0,0.0,False,False,0,,False,False,True
 345620,The Labyrinth of Grisaia,"Jun 22, 2016",0 - 20000,1,13.49,0,125,19,0,Frontwing,Frontwing USA,"Adventure,Casual",2016-06-22,2016,6,0,20000,10000.0,True,False,144,0.8680555555555556,False,False,True
-2963220,Ruins of Endoth,"Sep 26, 2025",0 - 20000,0,4.99,0,0,0,0,KLG Games Ltd,,"Action,Adventure,Indie,RPG,Early Access",2025-09-26,2025,9,0,20000,10000.0,True,False,0,,False,False,True
+2963220,Ruins of Endoth,"Sep 26, 2025",0 - 20000,0,4.99,0,0,0,0,KLG Games Ltd,N/A,"Action,Adventure,Indie,RPG,Early Access",2025-09-26,2025,9,0,20000,10000.0,True,False,0,,False,False,True
 2078360,Futa University,"Jul 21, 2022",0 - 20000,0,1.39,0,0,0,0,Cute Pen Games,Cute Pen Games,Casual,2022-07-21,2022,7,0,20000,10000.0,True,False,0,,False,False,True
 252890,Dracula: Love Kills,"Oct 29, 2013",50000 - 100000,3,0.99,0,265,63,370,Waterlily Games,Frogwares,"Adventure,Casual",2013-10-29,2013,10,50000,100000,75000.0,True,False,328,0.8079268292682927,False,False,False
 2448490,Hentai Jigsaw Puzzle Collection: Spring Edition,"Oct 11, 2023",0 - 0,0,1.99,0,0,0,0,NSFWEntertainment,NSFWEntertainment,Casual,2023-10-11,2023,10,0,0,0.0,False,False,0,,False,False,True
@@ -7945,7 +7945,7 @@ AppID,Name,Release date,Estimated owners,Peak CCU,Price,Metacritic score,Positiv
 937390,"Ah, Love!","Oct 1, 2018",0 - 20000,0,0.0,0,21,4,0,Lovixsama,Xitilon,"Casual,Indie",2018-10-01,2018,10,0,20000,10000.0,True,True,25,0.84,False,False,True
 1376470,Hunted,"Sep 4, 2020",200000 - 500000,0,0.99,0,3,2,0,Daniel Long,David Long,Action,2020-09-04,2020,9,200000,500000,350000.0,True,False,5,,False,False,True
 1756490,Angels vs Demons,"Oct 3, 2021",0 - 20000,0,1.09,0,2,6,0,wow wow Games,wow wow Games,"Casual,Indie,Strategy",2021-10-03,2021,10,0,20000,10000.0,True,False,8,,False,False,True
-1142090,Playing Both Sides,"Sep 24, 2019",50000 - 100000,0,0.99,0,7,1,0,,,"Adventure,Casual,Indie,RPG",2019-09-24,2019,9,50000,100000,75000.0,True,False,8,,False,False,True
+1142090,Playing Both Sides,"Sep 24, 2019",50000 - 100000,0,0.99,0,7,1,0,N/A,N/A,"Adventure,Casual,Indie,RPG",2019-09-24,2019,9,50000,100000,75000.0,True,False,8,,False,False,True
 954920,Flank That Tank!,"Oct 17, 2018",0 - 20000,0,5.99,0,2,0,0,Game Studio Abraham Stolk Inc.,Game Studio Abraham Stolk Inc.,Action,2018-10-17,2018,10,0,20000,10000.0,True,False,2,,False,False,True
 2244830,Nautikin Adventures,"Apr 15, 2025",0 - 20000,0,7.49,0,17,1,0,Revmatek,Revmatek,"Action,Adventure,Casual,Indie,Racing,Simulation",2025-04-15,2025,4,0,20000,10000.0,True,False,18,,False,False,True
 2772420,A Futanari SPAT in my MOUTH!,"Mar 20, 2024",0 - 20000,0,0.66,0,0,0,0,owlyboi,owlyboi,Adventure,2024-03-20,2024,3,0,20000,10000.0,True,False,0,,False,False,True
@@ -10959,7 +10959,7 @@ AppID,Name,Release date,Estimated owners,Peak CCU,Price,Metacritic score,Positiv
 700590,Ghostly Horizon,"Apr 3, 2018",0 - 20000,0,0.0,0,14,6,0,Bit Nurse,Bit Nurse,"Action,Adventure,Indie,Early Access",2018-04-03,2018,4,0,20000,10000.0,True,True,20,0.7,False,False,True
 2279410,The Zombie Neighborhood,"Nov 21, 2023",50000 - 100000,0,6.29,0,19,13,0,Half Moon Game Development,Half Moon Game Development,"Action,Indie",2023-11-21,2023,11,50000,100000,75000.0,True,False,32,0.59375,False,False,True
 1127290,Battle Survive Hentai,"Dec 11, 2019",0 - 20000,0,0.79,0,11,6,0,CggtGroup,CggtGroup,"Action,Indie",2019-12-11,2019,12,0,20000,10000.0,True,False,17,,False,False,True
-467940,Memoir En Code: Reissue,"Sep 21, 2016",0 - 20000,0,4.99,0,16,2,0,Kalopsia Games,,Indie,2016-09-21,2016,9,0,20000,10000.0,True,False,18,,False,False,True
+467940,Memoir En Code: Reissue,"Sep 21, 2016",0 - 20000,0,4.99,0,16,2,0,Kalopsia Games,N/A,Indie,2016-09-21,2016,9,0,20000,10000.0,True,False,18,,False,False,True
 2927140,The horrible inside,"May 2, 2024",0 - 20000,0,2.09,0,16,9,0,Neki4 Electronics,Neki4 Electronics,Adventure,2024-05-02,2024,5,0,20000,10000.0,True,False,25,0.64,False,False,True
 2906900,factory-company,"Apr 24, 2024",0 - 20000,0,3.99,0,2,0,0,gem12,gem12,"Indie,Simulation,Strategy,Early Access",2024-04-24,2024,4,0,20000,10000.0,True,False,2,,False,False,True
 2632660,HORNY TEACHERS WANT TO FUCK,"Oct 28, 2023",0 - 20000,0,3.99,0,0,0,0,InfiniteVR PORN Experiences,InfiniteVR PORN Experiences,"Action,Adventure",2023-10-28,2023,10,0,20000,10000.0,True,False,0,,False,False,True
@@ -14804,7 +14804,7 @@ AppID,Name,Release date,Estimated owners,Peak CCU,Price,Metacritic score,Positiv
 2391100,Button VR Expeditions,"Apr 29, 2023",0 - 20000,0,4.99,0,0,0,0,Alex VR,Alex VR,"Adventure,Indie,Sports,Strategy",2023-04-29,2023,4,0,20000,10000.0,True,False,0,,False,False,True
 374280,Hired Ops,"Apr 13, 2021",500000 - 1000000,108,0.0,0,10532,5109,1243,Absolut Soft LLC,,"Action,Free To Play,Massively Multiplayer",2021-04-13,2021,4,500000,1000000,750000.0,True,True,15641,0.6733584809155425,False,False,True
 3376990,Kabuto Park,"May 28, 2025",20000 - 50000,136,3.99,0,1035,1,117,"Doot,Zakku",Doot Tiny Games,"Casual,Indie,RPG,Simulation,Strategy",2025-05-28,2025,5,20000,50000,35000.0,True,False,1036,0.999034749034749,False,False,True
-2444530,Wreckage,"Nov 5, 2025",0 - 0,0,12.99,0,0,0,0,Jupiter Lighthouse Games,,"Action,Indie,Racing,Sports,Early Access",2025-11-05,2025,11,0,0,0.0,False,False,0,,False,False,True
+2444530,Wreckage,"Nov 5, 2025",0 - 0,0,12.99,0,0,0,0,Jupiter Lighthouse Games,N/A,"Action,Indie,Racing,Sports,Early Access",2025-11-05,2025,11,0,0,0.0,False,False,0,,False,False,True
 2349060,Tiny Man's Revenge Remastered,"Sep 20, 2023",0 - 20000,0,19.99,0,1,0,0,ShangkoStudio,ShangkoStudio,"Action,Adventure,Indie",2023-09-20,2023,9,0,20000,10000.0,True,False,1,,False,False,True
 962630,Transient: Extended Edition,"Oct 28, 2020",50000 - 100000,0,3.59,65,220,92,148,Stormling Studios,Iceberg Interactive,"Adventure,Indie",2020-10-28,2020,10,50000,100000,75000.0,True,False,312,0.7051282051282052,False,False,True
 1821170,Steph's Revenge,"Jan 4, 2022",0 - 20000,0,0.75,0,3,0,0,Denjor Games,Denjor Games,"Action,Adventure,Indie",2022-01-04,2022,1,0,20000,10000.0,True,False,3,,False,False,True
@@ -15313,7 +15313,7 @@ AppID,Name,Release date,Estimated owners,Peak CCU,Price,Metacritic score,Positiv
 1070790,Freshly Frosted,"Jun 10, 2022",0 - 20000,0,4.79,0,332,5,310,"Ty Taylor,Amanda End,Ally Taylor,Josie Brechner",The Quantum Astrophysicists Guild,"Casual,Indie,Simulation,Strategy",2022-06-10,2022,6,0,20000,10000.0,True,False,337,0.9851632047477745,False,False,True
 1539590,Omniblast,"Mar 24, 2021",20000 - 50000,0,0.0,0,6,2,0,John Borkowski,BorkoBoks Studio,"Action,Adventure,Indie,Strategy",2021-03-24,2021,3,20000,50000,35000.0,True,True,8,,False,False,True
 1671210,DELTARUNE,"Jun 4, 2025",1000000 - 2000000,83936,19.99,0,2804,31,1283,tobyfox,tobyfox,"Indie,RPG",2025-06-04,2025,6,1000000,2000000,1500000.0,True,False,2835,0.9890652557319224,False,False,True
-531240,Max Stern,"Oct 21, 2016",0 - 20000,0,4.99,0,21,19,217,Lupan Artiom Oleg,,"Action,Adventure,Indie",2016-10-21,2016,10,0,20000,10000.0,True,False,40,0.525,False,False,True
+531240,Max Stern,"Oct 21, 2016",0 - 20000,0,4.99,0,21,19,217,Lupan Artiom Oleg,None,"Action,Adventure,Indie",2016-10-21,2016,10,0,20000,10000.0,True,False,40,0.525,False,False,True
 3774090,Brominion Playtest,"Jun 24, 2025",0 - 0,0,0.0,0,0,0,0,,,,2025-06-24,2025,6,0,0,0.0,False,True,0,,True,False,False
 3361090,FeedMe. Puzzle,"Dec 5, 2024",0 - 20000,0,1.99,0,0,0,0,Siso,Siso,"Casual,Indie",2024-12-05,2024,12,0,20000,10000.0,True,False,0,,False,False,True
 3462570,Tombs Of Myra,"Mar 29, 2025",0 - 20000,0,2.24,0,0,1,0,Asylum Square,Asylum Square,"Adventure,Casual,Indie,Strategy",2025-03-29,2025,3,0,20000,10000.0,True,False,1,,False,False,True
@@ -16916,7 +16916,7 @@ AppID,Name,Release date,Estimated owners,Peak CCU,Price,Metacritic score,Positiv
 423750,Gardenarium,"Feb 25, 2016",0 - 20000,0,3.0,0,31,10,0,"Paloma Dawkins,Kyler Kelly,Catherine Debard",KO_OP mode,"Casual,Indie",2016-02-25,2016,2,0,20000,10000.0,True,False,41,0.7560975609756098,False,False,True
 1374590,Monsterwolf,"Aug 11, 2020",50000 - 100000,0,0.99,0,0,2,0,小狗肠,小狗肠,"Indie,RPG,Strategy",2020-08-11,2020,8,50000,100000,75000.0,True,False,2,,False,False,True
 857690,Lagoon Lounge : The Poisonous Fountain,"Jul 5, 2018",20000 - 50000,2,8.39,0,551,38,118,KAIJYU-09,KAIJYU-09,"Adventure,Casual,Indie,Simulation",2018-07-05,2018,7,20000,50000,35000.0,True,False,589,0.9354838709677419,False,False,True
-1529810,Psycholonials,"Feb 3, 2021",0 - 20000,2,0.0,0,859,102,175,Andrew Hussie,,"Adventure,Casual,Indie,Free To Play",2021-02-03,2021,2,0,20000,10000.0,True,True,961,0.8938605619146722,False,False,True
+1529810,Psycholonials,"Feb 3, 2021",0 - 20000,2,0.0,0,859,102,175,Andrew Hussie,None,"Adventure,Casual,Indie,Free To Play",2021-02-03,2021,2,0,20000,10000.0,True,True,961,0.8938605619146722,False,False,True
 933060,Hentai Weed PuZZles,"Sep 13, 2018",20000 - 50000,0,0.49,0,130,39,0,Nikita Ghost_RUS,Ghost_RUS Games,"Casual,Indie",2018-09-13,2018,9,20000,50000,35000.0,True,False,169,0.7692307692307693,False,False,True
 2785810,Road Engineer,"Feb 18, 2024",0 - 20000,0,4.49,0,10,1,0,Vincent Dhaudt,Vincent Dhaudt,"Indie,Simulation,Strategy",2024-02-18,2024,2,0,20000,10000.0,True,False,11,,False,False,True
 1978100,Grand Prix Story,"Oct 10, 2022",0 - 20000,4,5.66,0,164,16,2193,"Kairosoft Co.,Ltd","Kairosoft Co.,Ltd","Casual,Indie,Racing,Simulation,Sports,Strategy",2022-10-10,2022,10,0,20000,10000.0,True,False,180,0.9111111111111111,False,False,True
@@ -18133,7 +18133,7 @@ AppID,Name,Release date,Estimated owners,Peak CCU,Price,Metacritic score,Positiv
 1026820,Coloring Game,"Apr 12, 2019",200000 - 500000,12,0.0,0,3322,260,346,L. Stotch,L. Stotch,"Casual,Indie,Free To Play",2019-04-12,2019,4,200000,500000,350000.0,True,True,3582,0.9274148520379676,False,False,True
 934060,Wish Giver 偿愿人,"Nov 9, 2018",50000 - 100000,0,0.0,0,181,50,0,Kel,0Cube,"Adventure,Casual,Free To Play,Indie,RPG,Simulation,Strategy",2018-11-09,2018,11,50000,100000,75000.0,True,True,231,0.7835497835497836,False,False,True
 2073240,Omnichess Playtest,"Jul 9, 2022",0 - 0,0,0.0,0,0,0,0,,,,2022-07-09,2022,7,0,0,0.0,False,True,0,,True,False,False
-881910,The Battle Of Ages,"Sep 7, 2018",0 - 20000,0,4.99,0,2,1,0,,,"Action,Indie,Massively Multiplayer,RPG,Early Access",2018-09-07,2018,9,0,20000,10000.0,True,False,3,,False,False,True
+881910,The Battle Of Ages,"Sep 7, 2018",0 - 20000,0,4.99,0,2,1,0,None,None,"Action,Indie,Massively Multiplayer,RPG,Early Access",2018-09-07,2018,9,0,20000,10000.0,True,False,3,,False,False,True
 2410940,Der Pfad des Pinguins,"Apr 8, 2024",0 - 20000,0,5.39,0,3,0,0,Pinguin0711,Pinguin Games,"Adventure,Casual,Indie,RPG,Early Access",2024-04-08,2024,4,0,20000,10000.0,True,False,3,,False,False,True
 565540,The Turkey of Christmas Past,"Dec 19, 2016",0 - 20000,0,8.99,0,11,3,0,Dinan Studios,Dinan Studios,"Action,Indie",2016-12-19,2016,12,0,20000,10000.0,True,False,14,,False,False,True
 3878050,Raidbound Playtest,"Jul 15, 2025",0 - 0,0,0.0,0,0,0,0,,,,2025-07-15,2025,7,0,0,0.0,False,True,0,,True,False,False
@@ -18385,7 +18385,7 @@ AppID,Name,Release date,Estimated owners,Peak CCU,Price,Metacritic score,Positiv
 822130,Flynn and Freckles,"Sep 7, 2018",0 - 20000,0,9.99,0,3,10,0,Rookie Hero Games,Rookie Hero Games,"Adventure,Casual,Indie",2018-09-07,2018,9,0,20000,10000.0,True,False,13,,False,False,True
 2893130,Kit Cat,"Apr 12, 2024",0 - 20000,0,1.99,0,3,0,0,GamerHub,GamerHub,"Casual,Indie",2024-04-12,2024,4,0,20000,10000.0,True,False,3,,False,False,True
 1148770,Not An Angels: Erotic Puzzle,"Jan 8, 2021",0 - 20000,1,0.0,0,0,0,0,Senespri,Senespri,Casual,2021-01-08,2021,1,0,20000,10000.0,True,True,0,,False,False,True
-1115380,BallBoi,"Aug 8, 2019",20000 - 50000,0,0.0,0,48,16,0,"Daniel Fuller,Cameron Beattie",,"Casual,Free To Play,Indie",2019-08-08,2019,8,20000,50000,35000.0,True,True,64,0.75,False,False,True
+1115380,BallBoi,"Aug 8, 2019",20000 - 50000,0,0.0,0,48,16,0,"Daniel Fuller,Cameron Beattie",None,"Casual,Free To Play,Indie",2019-08-08,2019,8,20000,50000,35000.0,True,True,64,0.75,False,False,True
 2121360,东北之夏,"Jan 9, 2023",0 - 0,0,0.0,0,0,0,0,庄不纯工作室,庄不纯工作室,"Free To Play,RPG",2023-01-09,2023,1,0,0,0.0,False,True,0,,False,False,True
 2436680,Crimen - Mercenary Tales,"Sep 14, 2023",0 - 20000,0,2.24,0,14,8,0,Carbon Studio,Carbon Studio,"Action,Adventure",2023-09-14,2023,9,0,20000,10000.0,True,False,22,0.6363636363636364,False,False,True
 1015700,Land Of The Void,"Feb 18, 2025",0 - 20000,0,0.99,0,39,22,0,GQJoy Information Technology Co.Ltd,GQJoy Information Technology Co.Ltd,"Adventure,Indie",2025-02-18,2025,2,0,20000,10000.0,True,False,61,0.639344262295082,False,False,True
@@ -19866,7 +19866,7 @@ AppID,Name,Release date,Estimated owners,Peak CCU,Price,Metacritic score,Positiv
 2076250,Sunday Gold: Prologue,"Aug 10, 2022",0 - 0,0,0.0,0,0,0,0,BKOM Studios,Team17,"Action,Adventure,Indie,RPG,Free To Play",2022-08-10,2022,8,0,0,0.0,False,True,0,,False,False,True
 978910,Necro Defense,"Jan 25, 2019",0 - 20000,0,0.0,0,4,3,0,3D FACTORY,3D FACTORY,"Action,Simulation,Strategy",2019-01-25,2019,1,0,20000,10000.0,True,True,7,,False,False,True
 2976870,Taiwan Love Story⁵,"Dec 18, 2024",20000 - 50000,11,14.39,0,640,105,179,"快樂怪物,紳士吉娃,Maker製造機","LewdLoco,Mango Party,Mango Party News","Casual,Indie,RPG,Simulation",2024-12-18,2024,12,20000,50000,35000.0,True,False,745,0.8590604026845637,False,False,True
-3696020,Raidbound,"Nov 17, 2025",0 - 0,0,3.99,0,0,0,0,Rustin Robinson,,"Casual,Indie,Simulation,Strategy",2025-11-17,2025,11,0,0,0.0,False,False,0,,False,False,True
+3696020,Raidbound,"Nov 17, 2025",0 - 0,0,3.99,0,0,0,0,Rustin Robinson,None,"Casual,Indie,Simulation,Strategy",2025-11-17,2025,11,0,0,0.0,False,False,0,,False,False,True
 2945760,Forgotten Skies Playtest,"Apr 26, 2024",0 - 0,0,0.0,0,0,0,0,,,,2024-04-26,2024,4,0,0,0.0,False,True,0,,True,False,False
 1735980,Love Flute,"Oct 1, 2021",20000 - 50000,0,9.99,0,257,38,10,"TALESSHOP Co., Ltd.","TALESSHOP Co., Ltd.,Smilegate","Casual,Indie",2021-10-01,2021,10,20000,50000,35000.0,True,False,295,0.8711864406779661,False,False,True
 1907420,SEARCH ALL - MUSHROOMS,"Mar 1, 2022",0 - 20000,0,0.59,0,42,8,0,Laush Dmitriy Sergeevich,Laush Studio,"Casual,Indie",2022-03-01,2022,3,0,20000,10000.0,True,False,50,0.84,False,False,True
@@ -19920,7 +19920,7 @@ AppID,Name,Release date,Estimated owners,Peak CCU,Price,Metacritic score,Positiv
 1831780,HYPERJUSTICE,"Dec 16, 2021",0 - 20000,0,1.24,0,13,1,0,"Jackson Clayton,Andy Sharpe,Liam A'Hearn,Zane Kidwell",Jackson Clayton,"Action,Indie",2021-12-16,2021,12,0,20000,10000.0,True,False,14,,False,False,True
 1097470,Roopocket,"Sep 18, 2019",0 - 20000,0,14.99,0,2,0,0,Creactstudios,Creactstudios,"Action,Adventure,Casual,Indie,Simulation",2019-09-18,2019,9,0,20000,10000.0,True,False,2,,False,False,True
 3077710,Dice,"Aug 10, 2024",0 - 0,0,0.0,0,0,0,0,Batata Studios,Batata Studios,"Casual,Indie,Free To Play",2024-08-10,2024,8,0,0,0.0,False,True,0,,False,False,True
-1064030,King of the Cul-De-Sac,"Sep 23, 2020",20000 - 50000,0,0.0,0,54,4,0,Matthew Vimislik,,"Casual,Indie,Free To Play",2020-09-23,2020,9,20000,50000,35000.0,True,True,58,0.9310344827586207,False,False,True
+1064030,King of the Cul-De-Sac,"Sep 23, 2020",20000 - 50000,0,0.0,0,54,4,0,Matthew Vimislik,N/A,"Casual,Indie,Free To Play",2020-09-23,2020,9,20000,50000,35000.0,True,True,58,0.9310344827586207,False,False,True
 3054960,Into The Dread,"Jul 12, 2024",0 - 20000,0,1.49,0,6,8,0,D.B PRODUCTIONS,D.B PRODUCTIONS,"Action,Adventure,Indie",2024-07-12,2024,7,0,20000,10000.0,True,False,14,,False,False,True
 2997930,Reflections of Life: The Shattered Timeline Collector's Edition,"May 17, 2024",0 - 20000,0,6.99,0,0,0,0,Grandma Studios,BFG Entertainment,"Adventure,Casual",2024-05-17,2024,5,0,20000,10000.0,True,False,0,,False,False,True
 2076430,Protocol Xeno,"Aug 13, 2022",0 - 0,0,0.0,0,0,0,0,3to1 Games,Liam Healey,"Action,Indie",2022-08-13,2022,8,0,0,0.0,False,True,0,,False,False,True
@@ -20073,7 +20073,7 @@ AppID,Name,Release date,Estimated owners,Peak CCU,Price,Metacritic score,Positiv
 544370,Dead Hand Drive,"Sep 3, 2017",0 - 20000,0,3.99,0,0,1,0,Steampunk Wizards,Steampunk Wizards,"Violent,Action,Casual,Racing",2017-09-03,2017,9,0,20000,10000.0,True,False,1,,False,False,True
 1739360,Hold The Plates,"Sep 14, 2021",0 - 20000,0,0.0,0,3,2,0,12x1 Doze Por Um Studio,Ricardo Rodrigues Games,"Casual,Indie",2021-09-14,2021,9,0,20000,10000.0,True,True,5,,False,False,True
 1482090,"La légende des Diamétis, la quête de Chloé","Jan 25, 2021",20000 - 50000,0,1.99,0,0,2,0,Romain Bourbon,Romain Bourbon,"Action,Adventure,Casual,Indie,RPG",2021-01-25,2021,1,20000,50000,35000.0,True,False,2,,False,False,True
-2626100,The Energy Warrior / 能量战士,"Nov 14, 2023",0 - 20000,0,0.99,0,0,0,0,,,"Casual,RPG",2023-11-14,2023,11,0,20000,10000.0,True,False,0,,False,False,True
+2626100,The Energy Warrior / 能量战士,"Nov 14, 2023",0 - 20000,0,0.99,0,0,0,0,null,null,"Casual,RPG",2023-11-14,2023,11,0,20000,10000.0,True,False,0,,False,False,True
 1602460,Mazeing,"Jun 14, 2021",0 - 20000,0,0.99,0,1,0,0,CircleGames,CircleGames,Casual,2021-06-14,2021,6,0,20000,10000.0,True,False,1,,False,False,True
 3518850,Psychic Ward: Kill The Seven King Dragon,"Jul 12, 2025",0 - 20000,0,5.99,0,0,0,0,Bry Guy Studios,Bry Guy Studios,"Action,Adventure,Indie",2025-07-12,2025,7,0,20000,10000.0,True,False,0,,False,False,True
 1209990,烈山海一(BMS1),"Oct 21, 2020",0 - 20000,0,0.49,0,113,36,0,图纳密游戏,图纳密游戏,"Action,Adventure,Indie,RPG",2020-10-21,2020,10,0,20000,10000.0,True,False,149,0.7583892617449665,False,False,True
@@ -21087,7 +21087,7 @@ AppID,Name,Release date,Estimated owners,Peak CCU,Price,Metacritic score,Positiv
 1268420,Britannia,"Apr 4, 2024",0 - 20000,0,6.24,0,65,22,0,Avalon Digital,"PID Games,Avalon Digital,Dear Villagers","Indie,Simulation,Strategy",2024-04-04,2024,4,0,20000,10000.0,True,False,87,0.7471264367816092,False,False,True
 2865640,Help the Cats,"Sep 12, 2024",0 - 20000,0,1.99,0,19,2,0,yamonke,yamonke,Indie,2024-09-12,2024,9,0,20000,10000.0,True,False,21,0.9047619047619048,False,False,True
 3745240,Forepaper Engine Playtest,"May 30, 2025",0 - 0,0,0.0,0,0,0,0,,,,2025-05-30,2025,5,0,0,0.0,False,True,0,,True,False,False
-3984220,Blank Canvas,"Oct 14, 2025",0 - 20000,0,2.49,0,0,0,0,Blank Canvas Games,,"Action,Adventure,Casual,Indie,Early Access",2025-10-14,2025,10,0,20000,10000.0,True,False,0,,False,False,True
+3984220,Blank Canvas,"Oct 14, 2025",0 - 20000,0,2.49,0,0,0,0,Blank Canvas Games,N/A,"Action,Adventure,Casual,Indie,Early Access",2025-10-14,2025,10,0,20000,10000.0,True,False,0,,False,False,True
 1454480,Mystic Fate,"Apr 22, 2021",0 - 20000,0,1.99,0,1,0,0,"Collapse Games,JanduSoft",JanduSoft,"Action,Adventure,Indie",2021-04-22,2021,4,0,20000,10000.0,True,False,1,,False,False,True
 511560,World of Golf,"Dec 6, 2016",0 - 20000,0,4.99,0,10,8,0,Krazy Studios,Krazy Studios,"Casual,Indie,Simulation,Sports",2016-12-06,2016,12,0,20000,10000.0,True,False,18,,False,False,True
 3327890,Hidden Bloodhunt Playtest,"Dec 6, 2024",0 - 0,0,0.0,0,0,0,0,,,,2024-12-06,2024,12,0,0,0.0,False,True,0,,True,False,False
@@ -21104,7 +21104,7 @@ AppID,Name,Release date,Estimated owners,Peak CCU,Price,Metacritic score,Positiv
 3634910,Shadow Sprinter,"May 12, 2025",0 - 20000,0,0.0,0,0,0,0,MD,Xie Jin Tao,"Casual,Free To Play",2025-05-12,2025,5,0,20000,10000.0,True,True,0,,False,False,True
 1574270,Sucker for Love: First Date,"Jan 20, 2022",100000 - 200000,3,3.99,0,2698,47,131,Akabaka,DreadXP,"Indie,RPG,Simulation",2022-01-20,2022,1,100000,200000,150000.0,True,False,2745,0.9828779599271402,False,False,True
 1309130,Lucky and a life worth living - a jigsaw puzzle tale,"May 20, 2020",0 - 20000,1,1.39,0,96,5,0,Mens Sana Interactive,Mens Sana Interactive,Casual,2020-05-20,2020,5,0,20000,10000.0,True,False,101,0.9504950495049505,False,False,True
-1952630,Sea of Choices,"Aug 24, 2023",0 - 20000,0,4.99,0,5,0,0,SwanSoft,,"Indie,RPG",2023-08-24,2023,8,0,20000,10000.0,True,False,5,,False,False,True
+1952630,Sea of Choices,"Aug 24, 2023",0 - 20000,0,4.99,0,5,0,0,SwanSoft,N/A,"Indie,RPG",2023-08-24,2023,8,0,20000,10000.0,True,False,5,,False,False,True
 2245440,长生派对 Playtest,"Dec 8, 2022",0 - 0,0,0.0,0,0,0,0,,,,2022-12-08,2022,12,0,0,0.0,False,True,0,,True,False,False
 1428150,SAVAGE,"Dec 21, 2020",0 - 20000,0,0.99,0,4,0,0,Lightning Cop,HM.GAMES,"Action,Adventure,Indie,RPG,Simulation",2020-12-21,2020,12,0,20000,10000.0,True,False,4,,False,False,True
 1392560,Serious Fun Football,"Jul 14, 2022",0 - 20000,0,9.99,0,30,31,0,KW-SFF,KW-SFF,"Action,Casual,Indie,Simulation,Sports,Early Access",2022-07-14,2022,7,0,20000,10000.0,True,False,61,0.4918032786885246,False,False,True
@@ -21399,7 +21399,7 @@ AppID,Name,Release date,Estimated owners,Peak CCU,Price,Metacritic score,Positiv
 1975730,Grimhunt,"May 25, 2022",0 - 20000,0,1.24,0,4,4,0,MrBoscheinen,MrBoscheinen,"Indie,Simulation,Strategy,Early Access",2022-05-25,2022,5,0,20000,10000.0,True,False,8,,False,False,True
 1164690,Wigmund,"Mar 28, 2022",100000 - 200000,1,2.99,0,572,132,1197,The Scholastics,The Scholastics,RPG,2022-03-28,2022,3,100000,200000,150000.0,True,False,704,0.8125,False,False,True
 2992630,Brawlers of Duality Playtest,"Oct 6, 2024",0 - 0,0,0.0,0,0,0,0,,,,2024-10-06,2024,10,0,0,0.0,False,True,0,,True,False,False
-436240,Melancholy Republic,"Apr 12, 2018",0 - 20000,0,9.99,0,16,7,0,Cloud Runner Studios,,"Adventure,Casual,Indie",2018-04-12,2018,4,0,20000,10000.0,True,False,23,0.6956521739130435,False,False,True
+436240,Melancholy Republic,"Apr 12, 2018",0 - 20000,0,9.99,0,16,7,0,Cloud Runner Studios,None,"Adventure,Casual,Indie",2018-04-12,2018,4,0,20000,10000.0,True,False,23,0.6956521739130435,False,False,True
 2116600,럭키 스태미나,"Aug 27, 2022",0 - 20000,1,0.0,0,0,0,0,유진게임즈,유진게임즈,"Casual,Free To Play,Indie,Simulation",2022-08-27,2022,8,0,20000,10000.0,True,True,0,,False,False,True
 2871500,Moved mind,"Jun 7, 2024",0 - 20000,0,4.49,0,1,10,0,SeekmindProductions,SeekmindProductions,"Action,Adventure,Indie",2024-06-07,2024,6,0,20000,10000.0,True,False,11,,False,False,True
 2886920,Bud Masters - Peace Edition,"Apr 26, 2024",0 - 0,0,0.0,0,0,0,0,Other Account Games,The Streets Network,"Casual,Indie,Free To Play",2024-04-26,2024,4,0,0,0.0,False,True,0,,False,False,True
@@ -24421,7 +24421,7 @@ AppID,Name,Release date,Estimated owners,Peak CCU,Price,Metacritic score,Positiv
 3532290,A Simple Platformer,"Apr 10, 2025",0 - 0,0,4.99,0,0,0,0,ImpureHatred,ImpureHatred,"Action,Indie",2025-04-10,2025,4,0,0,0.0,False,False,0,,False,False,True
 1356440,Kidnapped! A Royal Birthday,"Aug 20, 2020",20000 - 50000,0,2.99,0,11,11,0,Choice of Games,Choice of Games,"Action,Adventure,Casual,Indie,RPG",2020-08-20,2020,8,20000,50000,35000.0,True,False,22,0.5,False,False,True
 1248520,Entertainment Hero 2,"Mar 1, 2020",0 - 20000,0,1.49,0,1,0,0,Windzen,Windzen,"Action,Indie",2020-03-01,2020,3,0,20000,10000.0,True,False,1,,False,False,True
-1147850,Brother Brother,"Nov 7, 2019",0 - 20000,0,0.0,0,37,1,0,Patrick VanMackelberg,,"Action,Adventure,Casual,Indie,RPG,Free To Play",2019-11-07,2019,11,0,20000,10000.0,True,True,38,0.9736842105263158,False,False,True
+1147850,Brother Brother,"Nov 7, 2019",0 - 20000,0,0.0,0,37,1,0,Patrick VanMackelberg,None,"Action,Adventure,Casual,Indie,RPG,Free To Play",2019-11-07,2019,11,0,20000,10000.0,True,True,38,0.9736842105263158,False,False,True
 2467800,Attack of the PETSCII Robots (DOS),"Jun 29, 2023",0 - 20000,0,9.99,0,9,0,0,"8-Bit Productions, LLC",NMSE & Co LLC,Strategy,2023-06-29,2023,6,0,20000,10000.0,True,False,9,,False,False,True
 2552900,CIPHER-8,"Sep 12, 2023",0 - 20000,1,0.0,0,25,0,0,Ludokultur,Ludokultur,"Casual,Indie,Strategy",2023-09-12,2023,9,0,20000,10000.0,True,True,25,1.0,False,False,True
 3397480,SLOWLY FIGHTER,"Mar 6, 2025",0 - 20000,0,5.99,0,11,0,0,Bakumatsu Games,Bakumatsu Games,"Action,Indie,Sports",2025-03-06,2025,3,0,20000,10000.0,True,False,11,,False,False,True
@@ -30316,7 +30316,7 @@ AppID,Name,Release date,Estimated owners,Peak CCU,Price,Metacritic score,Positiv
 3271310,Gordy,"Jul 11, 2025",0 - 20000,0,3.19,0,0,0,0,MyGrandfather Games,MyGrandfather Games,"Adventure,Casual,Indie",2025-07-11,2025,7,0,20000,10000.0,True,False,0,,False,False,True
 1727620,Neighbor Diana,"Sep 2, 2021",0 - 20000,0,0.49,0,0,0,0,Uintani,Uintani,"Adventure,Indie",2021-09-02,2021,9,0,20000,10000.0,True,False,0,,False,False,True
 1570290,Hyper Dungeon Crawler,"Jul 31, 2021",0 - 20000,0,3.49,0,8,3,0,Tony Wang,Tony Wang,"Adventure,Casual,Indie,RPG,Strategy",2021-07-31,2021,7,0,20000,10000.0,True,False,11,,False,False,True
-442710,Fantasy Tales Online,"May 5, 2016",100000 - 200000,3,0.0,0,318,144,59,Cold Tea Studio,,"Free To Play,Indie,Massively Multiplayer,RPG,Early Access",2016-05-05,2016,5,100000,200000,150000.0,True,True,462,0.6883116883116883,False,False,True
+442710,Fantasy Tales Online,"May 5, 2016",100000 - 200000,3,0.0,0,318,144,59,Cold Tea Studio,NA,"Free To Play,Indie,Massively Multiplayer,RPG,Early Access",2016-05-05,2016,5,100000,200000,150000.0,True,True,462,0.6883116883116883,False,False,True
 873320,Life's Playground,"Jun 12, 2018",0 - 20000,0,0.49,0,10,15,0,SimProse Studios,Conglomerate 5,"Casual,Indie,Simulation,Strategy",2018-06-12,2018,6,0,20000,10000.0,True,False,25,0.4,False,False,True
 1591680,Open Mod 2025,"Jun 26, 2023",0 - 0,0,0.0,0,0,0,0,Hyper Gamey,Hyper Gamey,"Action,Adventure,Casual,Indie,Massively Multiplayer,Simulation,Free To Play,Early Access",2023-06-26,2023,6,0,0,0.0,False,True,0,,False,False,True
 1780150,Maze Mayhem,"Oct 31, 2021",0 - 20000,0,2.99,0,0,0,0,Matthew McClymond,Matthew McClymond,"Action,Casual,Indie,Early Access",2021-10-31,2021,10,0,20000,10000.0,True,False,0,,False,False,True
@@ -33721,7 +33721,7 @@ AppID,Name,Release date,Estimated owners,Peak CCU,Price,Metacritic score,Positiv
 601530,Darkarta: A Broken Heart's Quest Collector's Edition,"Mar 8, 2017",0 - 20000,1,3.99,0,836,66,394,Tuttifrutti Interactive,Tuttifrutti Interactive,"Adventure,Casual,Indie",2017-03-08,2017,3,0,20000,10000.0,True,False,902,0.926829268292683,False,False,True
 2725200,Prisoners,"Aug 15, 2024",0 - 20000,2,1.49,0,397,157,161,Brave Cat Games,Brave Cat Games,"Action,Casual,Indie,Strategy",2024-08-15,2024,8,0,20000,10000.0,True,False,554,0.7166064981949458,False,False,True
 2425290,Project Third Eye,"Aug 18, 2023",0 - 20000,0,11.99,0,116,32,94,Marcel Remmers,Marcel Remmers,"Action,Indie,Simulation,Early Access",2023-08-18,2023,8,0,20000,10000.0,True,False,148,0.7837837837837838,False,False,True
-1607400,Occupation 2.5,"Jul 20, 2021",20000 - 50000,0,3.99,0,31,11,0,the3daction.com,,"Action,Adventure,Indie",2021-07-20,2021,7,20000,50000,35000.0,True,False,42,0.7380952380952381,False,False,True
+1607400,Occupation 2.5,"Jul 20, 2021",20000 - 50000,0,3.99,0,31,11,0,the3daction.com,None,"Action,Adventure,Indie",2021-07-20,2021,7,20000,50000,35000.0,True,False,42,0.7380952380952381,False,False,True
 3495040,100 Dubai Cats,"Oct 19, 2025",0 - 0,0,1.59,0,0,0,0,"100 Cozy Games,Cats","100 Cozy Games,Cats","Casual,Indie,Free To Play",2025-10-19,2025,10,0,0,0.0,False,False,0,,False,False,True
 723600,Star Swapper,"Apr 17, 2018",0 - 20000,0,2.99,0,7,0,0,Titanite Games S.A.,Titanite Games S.A.,"Casual,Indie",2018-04-17,2018,4,0,20000,10000.0,True,False,7,,False,False,True
 2702470,Poly Roam,"Dec 21, 2023",0 - 20000,0,7.69,0,87,29,27,NightTime Co.,NightTime Co.,"Action,Adventure,Casual,Indie,Early Access",2023-12-21,2023,12,0,20000,10000.0,True,False,116,0.75,False,False,True
@@ -34021,7 +34021,7 @@ AppID,Name,Release date,Estimated owners,Peak CCU,Price,Metacritic score,Positiv
 894620,ATONE: Heart of the Elder Tree,"Jan 27, 2023",0 - 20000,0,2.99,71,111,19,406,Wildboy Studios,Untold Tales,"Action,Adventure,Indie,RPG",2023-01-27,2023,1,0,20000,10000.0,True,False,130,0.8538461538461538,False,False,True
 523760,Loot or Die,"Sep 13, 2016",0 - 20000,0,1.99,0,34,8,7,Chris Antoni,Chris Antoni,"Action,Adventure,Indie,Massively Multiplayer,RPG",2016-09-13,2016,9,0,20000,10000.0,True,False,42,0.8095238095238095,False,False,True
 1260770,Radio Station,"Mar 30, 2020",0 - 20000,0,0.99,0,14,6,0,Nikolay Karakelyan,Nikolay Karakelyan,"Adventure,Indie",2020-03-30,2020,3,0,20000,10000.0,True,False,20,0.7,False,False,True
-2862460,Beyond The Threshold,"Dec 5, 2025",0 - 20000,0,4.99,0,0,0,0,William Ritson,,Strategy,2025-12-05,2025,12,0,20000,10000.0,True,False,0,,False,False,True
+2862460,Beyond The Threshold,"Dec 5, 2025",0 - 20000,0,4.99,0,0,0,0,William Ritson,None,Strategy,2025-12-05,2025,12,0,20000,10000.0,True,False,0,,False,False,True
 1744610,Prime Directive,"May 22, 2023",0 - 20000,0,9.99,0,3,1,0,Jonathan Stoffer,KittySoft Studios,"Action,Adventure,Indie,Simulation",2023-05-22,2023,5,0,20000,10000.0,True,False,4,,False,False,True
 1472420,Thyrian Defenders Playtest,"Jan 11, 2021",0 - 0,0,0.0,0,0,0,0,,,,2021-01-11,2021,1,0,0,0.0,False,True,0,,True,False,False
 3173670,Graphical Siege,"Nov 13, 2024",0 - 20000,0,5.99,0,0,0,0,ZEYONN,ZEYONN GAMES,Action,2024-11-13,2024,11,0,20000,10000.0,True,False,0,,False,False,True
@@ -34576,7 +34576,7 @@ AppID,Name,Release date,Estimated owners,Peak CCU,Price,Metacritic score,Positiv
 764540,Tall Order,"Dec 3, 2020",0 - 20000,0,6.99,0,1,2,0,Jonas Molgaard,Sticky Snout Studio,"Action,Indie",2020-12-03,2020,12,0,20000,10000.0,True,False,3,,False,False,True
 1690030,Soup!,"Aug 11, 2021",0 - 20000,0,0.99,0,0,0,0,Boom Team,Boom Team,"Action,Adventure,Casual,Indie,RPG,Simulation",2021-08-11,2021,8,0,20000,10000.0,True,False,0,,False,False,True
 910290,CRACKPOT DESPOT: TRUMP WARFARE,"Aug 27, 2018",0 - 0,0,4.99,0,0,0,0,,,"Action,Adventure,Casual,Indie",2018-08-27,2018,8,0,0,0.0,False,False,0,,False,False,True
-307170,Borealis,"Sep 2, 2014",20000 - 50000,0,4.99,0,295,208,191,Conrad Nelson,,"Action,Casual,Indie",2014-09-02,2014,9,20000,50000,35000.0,True,False,503,0.5864811133200796,False,False,True
+307170,Borealis,"Sep 2, 2014",20000 - 50000,0,4.99,0,295,208,191,Conrad Nelson,None,"Action,Casual,Indie",2014-09-02,2014,9,20000,50000,35000.0,True,False,503,0.5864811133200796,False,False,True
 1250420,Star Seeker,"Mar 7, 2020",0 - 20000,0,0.0,0,0,0,0,Yukio Kuro,Yukio Kuro,"Casual,RPG",2020-03-07,2020,3,0,20000,10000.0,True,True,0,,False,False,True
 1980770,Floor44,"Mar 9, 2023",0 - 20000,0,5.59,0,88,45,0,Glen Games,Glen Games,"Action,Adventure,Indie,RPG",2023-03-09,2023,3,0,20000,10000.0,True,False,133,0.6616541353383458,False,False,True
 548080,Space Merchants: Arena,"Nov 4, 2016",50000 - 100000,0,3.49,0,16,9,256,Playito.com,Playito.com,"Action,Casual,Indie,Massively Multiplayer,RPG,Simulation",2016-11-04,2016,11,50000,100000,75000.0,True,False,25,0.64,False,False,True
@@ -35958,7 +35958,7 @@ AppID,Name,Release date,Estimated owners,Peak CCU,Price,Metacritic score,Positiv
 696250,Lost Shipwreck,"Sep 29, 2017",0 - 20000,0,0.99,0,19,17,0,Blueplant Entertainment,Blueplant Entertainment,"Adventure,Indie,Simulation,Early Access",2017-09-29,2017,9,0,20000,10000.0,True,False,36,0.5277777777777778,False,False,True
 3926670,Mazebreach,"Nov 23, 2025",0 - 20000,0,4.99,0,0,0,0,88Miles XR,88Miles XR,Action,2025-11-23,2025,11,0,20000,10000.0,True,False,0,,False,False,True
 1336340,-SPROUT-,"Jul 30, 2020",0 - 20000,0,5.99,0,87,3,0,"Sparkee Software, LLC","Sparkee Software, LLC","Action,Adventure,Indie",2020-07-30,2020,7,0,20000,10000.0,True,False,90,0.9666666666666667,False,False,True
-2621260,Pocket Race: Driver,"Nov 3, 2023",0 - 20000,0,1.49,0,0,1,0,"Eric Behme,Oliver Müller",,"Action,Casual,Racing",2023-11-03,2023,11,0,20000,10000.0,True,False,1,,False,False,True
+2621260,Pocket Race: Driver,"Nov 3, 2023",0 - 20000,0,1.49,0,0,1,0,"Eric Behme,Oliver Müller",None,"Action,Casual,Racing",2023-11-03,2023,11,0,20000,10000.0,True,False,1,,False,False,True
 1523900,Warfield,"Aug 6, 2022",20000 - 50000,0,3.99,0,4,9,0,Field Game Studio,Field Game Studio,"Action,Indie,Simulation,Strategy,Early Access",2022-08-06,2022,8,20000,50000,35000.0,True,False,13,,False,False,True
 3595130,Syvnta: Sovereignty,"May 29, 2025",0 - 20000,0,2.09,0,0,0,0,Valuk Burger Nibeless,Valuk Burger Nibeless,"Casual,Indie",2025-05-29,2025,5,0,20000,10000.0,True,False,0,,False,False,True
 823040,Griefer,"Apr 20, 2018",50000 - 100000,0,12.99,0,69,31,0,"Cuberz,CharileH","CasGame,CharileH","Casual,Indie",2018-04-20,2018,4,50000,100000,75000.0,True,False,100,0.69,False,False,True
@@ -36354,7 +36354,7 @@ AppID,Name,Release date,Estimated owners,Peak CCU,Price,Metacritic score,Positiv
 816810,Unlight:SchizoChronicle,"May 21, 2018",20000 - 50000,0,0.0,0,63,28,0,Techway,Techway,"Casual,Free To Play",2018-05-21,2018,5,20000,50000,35000.0,True,True,91,0.6923076923076923,False,False,True
 436950,Mosaic Maze,"Feb 12, 2016",0 - 20000,0,4.99,0,4,1,0,Raw Lion Workshop,Raw Lion Workshop,Indie,2016-02-12,2016,2,0,20000,10000.0,True,False,5,,False,False,True
 2399680,The Guestlist Playtest,"Apr 19, 2023",0 - 0,0,0.0,0,0,0,0,,,,2023-04-19,2023,4,0,0,0.0,False,True,0,,True,False,False
-2146680,Coffee For Robots,"Sep 29, 2022",0 - 0,0,0.0,0,0,0,0,Capreo Interactive,,"Casual,Indie,Simulation",2022-09-29,2022,9,0,0,0.0,False,True,0,,False,False,True
+2146680,Coffee For Robots,"Sep 29, 2022",0 - 0,0,0.0,0,0,0,0,Capreo Interactive,N/A,"Casual,Indie,Simulation",2022-09-29,2022,9,0,0,0.0,False,True,0,,False,False,True
 2226090,Athena Code,"Dec 13, 2022",20000 - 50000,0,3.99,0,2,2,0,ACKOSMIC Games,ACKOSMIC Games,"Action,Adventure,Indie",2022-12-13,2022,12,20000,50000,35000.0,True,False,4,,False,False,True
 537430,Inner Chains,"May 18, 2017",200000 - 500000,0,1.99,40,269,291,110,Telepaths Tree,IMGN.PRO,"Action,Adventure",2017-05-18,2017,5,200000,500000,350000.0,True,False,560,0.48035714285714287,False,False,True
 1495920,BulletGarden,"Feb 5, 2021",0 - 20000,0,0.99,0,17,1,0,StudioTwilight,StudioTwilight,"Action,Casual,Indie",2021-02-05,2021,2,0,20000,10000.0,True,False,18,,False,False,True
@@ -40095,7 +40095,7 @@ AppID,Name,Release date,Estimated owners,Peak CCU,Price,Metacritic score,Positiv
 2658640,Oasis Mission: Colony Sim,"Mar 10, 2025",0 - 20000,0,4.49,0,67,31,0,Lunar pug studio,Lunar pug studio,"Indie,Strategy",2025-03-10,2025,3,0,20000,10000.0,True,False,98,0.6836734693877551,False,False,True
 2307650,R-Lyke: Reverse Playtest,"Feb 3, 2023",0 - 0,0,0.0,0,0,0,0,,,,2023-02-03,2023,2,0,0,0.0,False,True,0,,True,False,False
 1283660,Game-Kun: Input Challenge,"Feb 9, 2021",0 - 20000,0,3.99,0,11,0,0,Kasa On,Kasa On Ideas Ltd.,"Action,Casual,Indie",2021-02-09,2021,2,0,20000,10000.0,True,False,11,,False,False,True
-1128690,Plunge,"Aug 23, 2019",20000 - 50000,0,4.99,0,127,15,0,Spooky Buns,,"Action,Adventure,Indie,Strategy",2019-08-23,2019,8,20000,50000,35000.0,True,False,142,0.8943661971830986,False,False,True
+1128690,Plunge,"Aug 23, 2019",20000 - 50000,0,4.99,0,127,15,0,Spooky Buns,N/A,"Action,Adventure,Indie,Strategy",2019-08-23,2019,8,20000,50000,35000.0,True,False,142,0.8943661971830986,False,False,True
 2768640,杀青,"Dec 13, 2024",0 - 20000,0,4.19,0,118,21,0,蒐藏馆工作室,OKJOY,"Adventure,Casual,Indie,RPG,Simulation,Strategy",2024-12-13,2024,12,0,20000,10000.0,True,False,139,0.8489208633093526,False,False,True
 2348740,Casino Heist,"Apr 27, 2023",20000 - 50000,0,3.99,0,4,3,0,Little Black Book Entertainment,Little Black Book Entertainment,Simulation,2023-04-27,2023,4,20000,50000,35000.0,True,False,7,,False,False,True
 987180,Black Salt Coreuption,"Mar 28, 2019",0 - 20000,0,9.99,0,9,5,0,"Ratti Entertainment LLC.,Taktyl Studios",Ratti Entertainment LLC.,"Action,Indie,Early Access",2019-03-28,2019,3,0,20000,10000.0,True,False,14,,False,False,True
@@ -40464,7 +40464,7 @@ AppID,Name,Release date,Estimated owners,Peak CCU,Price,Metacritic score,Positiv
 3907660,Tai Chi Like,"Aug 12, 2025",0 - 0,0,0.0,0,0,0,0,Kevin Wacknov,Mind Body Aware Games LLC,"Casual,Free To Play,Education",2025-08-12,2025,8,0,0,0.0,False,True,0,,False,False,True
 2958770,Mec Me Loffa,"Jun 10, 2024",0 - 0,0,0.0,0,0,0,0,Gli Smarmellati,Gli Smarmellati,"Action,Casual,Indie,Free To Play",2024-06-10,2024,6,0,0,0.0,False,True,0,,False,False,True
 2077590,Sidestep Legends,"Apr 13, 2023",0 - 20000,1,1.99,0,24,10,0,Lingon Studios,Lingon Studios,"Action,Indie,RPG",2023-04-13,2023,4,0,20000,10000.0,True,False,34,0.7058823529411765,False,False,True
-2424310,ReXueLinHun Dynasty,"May 25, 2023",0 - 20000,0,2.99,0,1,0,0,,,Indie,2023-05-25,2023,5,0,20000,10000.0,True,False,1,,False,False,True
+2424310,ReXueLinHun Dynasty,"May 25, 2023",0 - 20000,0,2.99,0,1,0,0,None,None,Indie,2023-05-25,2023,5,0,20000,10000.0,True,False,1,,False,False,True
 957680,Doughlings: Invasion,"Jul 31, 2019",0 - 20000,0,0.99,0,36,20,0,Hero Concept,Hero Concept,"Action,Indie",2019-07-31,2019,7,0,20000,10000.0,True,False,56,0.6428571428571429,False,False,True
 1893490,Razed Earth,"Mar 2, 2022",0 - 20000,0,2.99,0,0,1,0,Lone Data Studios,Lone Data Studios,"Action,Casual,Indie",2022-03-02,2022,3,0,20000,10000.0,True,False,1,,False,False,True
 1633830,The Shape On The Ground (Steam Edition),"Jun 15, 2021",0 - 20000,0,2.99,0,21,7,0,Somewhat Software,Somewhat Software,"Adventure,Indie",2021-06-15,2021,6,0,20000,10000.0,True,False,28,0.75,False,False,True
@@ -43446,7 +43446,7 @@ AppID,Name,Release date,Estimated owners,Peak CCU,Price,Metacritic score,Positiv
 1388140,Arwinia,"Nov 4, 2020",0 - 20000,0,2.99,0,3,2,0,Three Spot Games,Three Spot Games,"Action,Adventure,Indie",2020-11-04,2020,11,0,20000,10000.0,True,False,5,,False,False,True
 3173640,Ready Beat Fire Playtest,"Sep 12, 2024",0 - 0,0,0.0,0,0,0,0,,,,2024-09-12,2024,9,0,0,0.0,False,True,0,,True,False,False
 913100,RED: Lucid Nightmare,"Oct 9, 2018",0 - 20000,0,1.99,0,17,4,0,Bolder Games,Bolder Games,Indie,2018-10-09,2018,10,0,20000,10000.0,True,False,21,0.8095238095238095,False,False,True
-3770400,Ultimate Mythic Ski Jumping League,"Oct 31, 2025",0 - 20000,0,3.99,0,0,0,0,"Eric Behme,Oliver Müller",,"RPG,Sports",2025-10-31,2025,10,0,20000,10000.0,True,False,0,,False,False,True
+3770400,Ultimate Mythic Ski Jumping League,"Oct 31, 2025",0 - 20000,0,3.99,0,0,0,0,"Eric Behme,Oliver Müller",None,"RPG,Sports",2025-10-31,2025,10,0,20000,10000.0,True,False,0,,False,False,True
 1285180,Maneuver Warfare,"May 25, 2020",0 - 20000,0,17.49,0,17,2,0,Decisive Action Games,Decisive Action Games,Strategy,2020-05-25,2020,5,0,20000,10000.0,True,False,19,,False,False,True
 1683800,Robot Daycare,"Sep 3, 2021",0 - 0,0,0.0,0,0,0,0,KigyoDev,KigyoDev,"Casual,Indie,Free To Play",2021-09-03,2021,9,0,0,0.0,False,True,0,,False,False,True
 907900,Mystic Ruins,"Jul 21, 2018",0 - 20000,1,0.0,0,9,1,0,Elite Games,Elite Games,"Action,Adventure,Indie",2018-07-21,2018,7,0,20000,10000.0,True,True,10,,False,False,True
@@ -45852,7 +45852,7 @@ AppID,Name,Release date,Estimated owners,Peak CCU,Price,Metacritic score,Positiv
 3022560,The Banker Tycoon,"Nov 28, 2025",0 - 0,0,4.99,0,0,0,0,Lunatic Eclipse Studio,Lunatic Eclipse Studio,"Casual,Indie,Simulation",2025-11-28,2025,11,0,0,0.0,False,False,0,,False,False,True
 1551760,Struggling Ball,"Jul 2, 2021",0 - 20000,0,4.99,0,3,1,0,Struggling Ball,Struggling Ball,"Adventure,Casual,Indie",2021-07-02,2021,7,0,20000,10000.0,True,False,4,,False,False,True
 2725590,Degenheim Playtest,"Dec 11, 2023",0 - 0,0,0.0,0,0,0,0,,,,2023-12-11,2023,12,0,0,0.0,False,True,0,,True,False,False
-364450,Freshman Year,"Apr 20, 2015",0 - 20000,3,0.0,0,133,81,0,"Nina Freeman,Laura Knetzger,Stephen Lawrence Clark",,Indie,2015-04-20,2015,4,0,20000,10000.0,True,True,214,0.6214953271028038,False,False,True
+364450,Freshman Year,"Apr 20, 2015",0 - 20000,3,0.0,0,133,81,0,"Nina Freeman,Laura Knetzger,Stephen Lawrence Clark",N/A,Indie,2015-04-20,2015,4,0,20000,10000.0,True,True,214,0.6214953271028038,False,False,True
 540660,Sorcery Is for Saps,"Oct 14, 2016",0 - 20000,0,3.95,0,16,4,0,Choice of Games,Choice of Games,"Adventure,Indie,RPG",2016-10-14,2016,10,0,20000,10000.0,True,False,20,0.8,False,False,True
 844760,The Armclaw Experiment,"Apr 3, 2019",0 - 20000,0,4.99,0,4,4,0,MZ Games,MZ Games,"Adventure,Casual,Indie",2019-04-03,2019,4,0,20000,10000.0,True,False,8,,False,False,True
 993770,LazerGrrl,"Sep 26, 2025",0 - 20000,0,0.0,0,9,0,0,Sandwich Generation,Sandwich Generation,"Action,Indie,Strategy,Free To Play",2025-09-26,2025,9,0,20000,10000.0,True,True,9,,False,False,True
@@ -47438,7 +47438,7 @@ AppID,Name,Release date,Estimated owners,Peak CCU,Price,Metacritic score,Positiv
 3836570,Coaster Clash 2k99 - Roller Coaster Defense,"Jul 10, 2025",0 - 0,0,9.99,0,0,0,0,D4Y,D4YmakesGames,"Casual,Indie,Simulation,Strategy",2025-07-10,2025,7,0,0,0.0,False,False,0,,False,False,True
 1130660,Tiger Fighter 1931 Tora!Tora!,"Aug 13, 2019",20000 - 50000,0,0.0,0,3,3,0,TigerQiuQiu,TigerQiuQiu,"Action,Casual,Indie",2019-08-13,2019,8,20000,50000,35000.0,True,True,6,,False,False,True
 3764880,Seek and Seduce: Naomie,"Jul 9, 2025",0 - 20000,0,2.59,0,0,0,0,SummerPop Games,SummerPop Games,"Casual,Indie,Simulation",2025-07-09,2025,7,0,20000,10000.0,True,False,0,,False,False,True
-911050,Holiday Escape,"Aug 18, 2018",20000 - 50000,0,0.0,0,29,10,0,"Kit Gardner,Sam Robinson,Holly Gardner,Jason Runkel,Tommy Yoder,Josh Perusse",,"Action,Casual,Free To Play",2018-08-18,2018,8,20000,50000,35000.0,True,True,39,0.7435897435897436,False,False,True
+911050,Holiday Escape,"Aug 18, 2018",20000 - 50000,0,0.0,0,29,10,0,"Kit Gardner,Sam Robinson,Holly Gardner,Jason Runkel,Tommy Yoder,Josh Perusse",None,"Action,Casual,Free To Play",2018-08-18,2018,8,20000,50000,35000.0,True,True,39,0.7435897435897436,False,False,True
 589480,The Falconers: Moonlight,"Apr 18, 2017",0 - 20000,0,4.99,0,65,8,0,Bionic Penguin,Sekai Project,"Adventure,Casual,Indie",2017-04-18,2017,4,0,20000,10000.0,True,False,73,0.8904109589041096,False,False,True
 2183090,Corruption Ranch,"Nov 11, 2022",0 - 20000,0,4.99,0,0,0,0,Stormtasty,TastyCakes,"Casual,Indie,RPG,Simulation,Strategy",2022-11-11,2022,11,0,20000,10000.0,True,False,0,,False,False,True
 1727520,Yamafuda! 2nd station,"Sep 24, 2021",0 - 20000,1,6.49,0,221,6,0,KPC,KPC,"Casual,Indie,Strategy",2021-09-24,2021,9,0,20000,10000.0,True,False,227,0.973568281938326,False,False,True
@@ -47704,7 +47704,7 @@ AppID,Name,Release date,Estimated owners,Peak CCU,Price,Metacritic score,Positiv
 446110,Happy Critters,"Oct 20, 2016",0 - 20000,0,2.09,0,1,0,0,Dreamatrix,Dreamatrix,Casual,2016-10-20,2016,10,0,20000,10000.0,True,False,1,,False,False,True
 2221420,LIGHTNING Playtest,"Jan 15, 2023",0 - 0,0,0.0,0,0,0,0,,,,2023-01-15,2023,1,0,0,0.0,False,True,0,,True,False,False
 946330,Fallen Threats,"Dec 28, 2018",0 - 20000,0,2.99,0,3,0,0,Mario Almaguer,Mario Almaguer,"Action,Adventure,Indie",2018-12-28,2018,12,0,20000,10000.0,True,False,3,,False,False,True
-962270,Time Virus,"Nov 7, 2018",0 - 20000,0,0.99,0,1,0,0,,,"Adventure,Indie",2018-11-07,2018,11,0,20000,10000.0,True,False,1,,False,False,True
+962270,Time Virus,"Nov 7, 2018",0 - 20000,0,0.99,0,1,0,0,None,None,"Adventure,Indie",2018-11-07,2018,11,0,20000,10000.0,True,False,1,,False,False,True
 1982150,RWBY: Arrowfell,"Nov 15, 2022",20000 - 50000,2,29.99,0,207,87,499,WayForward,"WayForward,Arc System Works","Action,Adventure",2022-11-15,2022,11,20000,50000,35000.0,True,False,294,0.7040816326530612,False,False,True
 2463660,Sweet Girl Gurumelo,"Aug 1, 2023",0 - 0,0,0.0,0,0,0,0,Hamokalt,Hamokalt,Indie,2023-08-01,2023,8,0,0,0.0,False,True,0,,False,False,True
 2488340,Dream Town Island,"Nov 12, 2023",0 - 20000,23,6.81,0,321,9,1127,"Kairosoft Co.,Ltd","Kairosoft Co.,Ltd","Casual,Indie,Simulation,Strategy",2023-11-12,2023,11,0,20000,10000.0,True,False,330,0.9727272727272728,False,False,True
@@ -52924,7 +52924,7 @@ AppID,Name,Release date,Estimated owners,Peak CCU,Price,Metacritic score,Positiv
 3207820,Shallow Blue（浅蓝计划）,"Oct 3, 2024",0 - 20000,0,0.0,0,0,0,0,TheDarkxOrlik,TheDarkxOrlik,"Action,RPG,Free To Play",2024-10-03,2024,10,0,20000,10000.0,True,True,0,,False,False,True
 2539090,Cosmo Riders,"Mar 24, 2025",0 - 20000,1,2.39,0,27,1,0,Conversion7,Conversion7,"Action,Indie",2025-03-24,2025,3,0,20000,10000.0,True,False,28,0.9642857142857143,False,False,True
 1594100,My Insect Girl Can't Be This Cute,"Dec 19, 2024",0 - 20000,0,6.39,0,5,1,0,IFOnly,IFOnly,"Casual,Simulation",2024-12-19,2024,12,0,20000,10000.0,True,False,6,,False,False,True
-970800,Short Circuit VR,"Nov 19, 2018",50000 - 100000,0,0.0,0,105,23,0,"Stefan Bauwens,Cindy Ho",,"Indie,Simulation,Early Access",2018-11-19,2018,11,50000,100000,75000.0,True,True,128,0.8203125,False,False,True
+970800,Short Circuit VR,"Nov 19, 2018",50000 - 100000,0,0.0,0,105,23,0,"Stefan Bauwens,Cindy Ho",N/A,"Indie,Simulation,Early Access",2018-11-19,2018,11,50000,100000,75000.0,True,True,128,0.8203125,False,False,True
 1995420,Flora & Sauna,"Jun 6, 2022",0 - 20000,0,12.99,0,0,0,0,"Obcerd Productions,Enro & Oz",Obcerd Productions,"Casual,Indie,Simulation",2022-06-06,2022,6,0,20000,10000.0,True,False,0,,False,False,True
 3337920,Hidden Winter Things,"Dec 17, 2024",0 - 0,0,1.61,0,0,0,0,Galysh Company,Galysh Company,"Casual,Indie",2024-12-17,2024,12,0,0,0.0,False,False,0,,False,False,True
 471700,Greedy Guns,"Sep 1, 2017",0 - 20000,0,14.99,0,67,14,0,Tio Atum,Tio Atum,"Action,Adventure,Indie",2017-09-01,2017,9,0,20000,10000.0,True,False,81,0.8271604938271605,False,False,True
@@ -54806,7 +54806,7 @@ AppID,Name,Release date,Estimated owners,Peak CCU,Price,Metacritic score,Positiv
 3025290,UNDERWARD,"Feb 4, 2025",50000 - 100000,76,6.99,0,398,160,282,INTENSE,INTENSE,"Action,Adventure,Indie",2025-02-04,2025,2,50000,100000,75000.0,True,False,558,0.7132616487455197,False,False,True
 3047220,Tidy Backpack,"Sep 17, 2024",0 - 20000,2,1.99,0,63,0,0,BurGum Games,BurGum Games,"Casual,Indie",2024-09-17,2024,9,0,20000,10000.0,True,False,63,1.0,False,False,True
 1437100,Blue fencer Resurrection,"Oct 15, 2020",20000 - 50000,0,1.79,0,3,0,0,leimonya,leimonya,Action,2020-10-15,2020,10,20000,50000,35000.0,True,False,3,,False,False,True
-2636980,Hovermania,"Nov 22, 2023",0 - 20000,0,0.99,0,0,0,0,Scuffed Keys,,"Casual,Indie,Racing,Strategy",2023-11-22,2023,11,0,20000,10000.0,True,False,0,,False,False,True
+2636980,Hovermania,"Nov 22, 2023",0 - 20000,0,0.99,0,0,0,0,Scuffed Keys,None,"Casual,Indie,Racing,Strategy",2023-11-22,2023,11,0,20000,10000.0,True,False,0,,False,False,True
 4025270,Sancta,"Nov 28, 2025",0 - 20000,0,4.99,0,0,0,0,Jan Lebeda,Sword Games Studio,"Adventure,Early Access",2025-11-28,2025,11,0,20000,10000.0,True,False,0,,False,False,True
 1655940,Earth's Shadow,"Jan 31, 2023",20000 - 50000,1,7.49,0,83,9,32,WRF Studios,WRF Studios,"Action,RPG",2023-01-31,2023,1,20000,50000,35000.0,True,False,92,0.9021739130434783,False,False,True
 1354420,The protectors of Deya,"Jul 7, 2020",50000 - 100000,0,0.0,0,9,3,0,Not So Boring Games,Not So Boring Games,"Adventure,Casual,Indie,RPG",2020-07-07,2020,7,50000,100000,75000.0,True,True,12,,False,False,True
@@ -57171,7 +57171,7 @@ AppID,Name,Release date,Estimated owners,Peak CCU,Price,Metacritic score,Positiv
 780390,Space Bob vs. The Replicons,"Sep 28, 2018",20000 - 50000,0,3.74,0,87,10,0,Intravenous Software,Independent,"Action,Adventure,Casual,Indie,RPG",2018-09-28,2018,9,20000,50000,35000.0,True,False,97,0.8969072164948454,False,False,True
 1466290,The Change Architect,"Nov 25, 2020",20000 - 50000,0,0.0,0,33,19,0,"Chard,de Fault,Richard Campbell",Far Few Giants,"Adventure,Casual,Indie",2020-11-25,2020,11,20000,50000,35000.0,True,True,52,0.6346153846153846,False,False,True
 1713210,Go Emoji Go The Maze,"Aug 19, 2021",0 - 20000,0,7.99,0,1,0,0,Junior Mitil,Junior Mitil,"Action,Adventure,Casual,Indie,Massively Multiplayer,Racing,Simulation,Strategy",2021-08-19,2021,8,0,20000,10000.0,True,False,1,,False,False,True
-2377890,Windwalker,"Oct 20, 2023",0 - 20000,0,0.0,0,0,0,0,Rev Dev Studios,,"Action,Adventure,Casual,Indie,RPG,Free To Play",2023-10-20,2023,10,0,20000,10000.0,True,True,0,,False,False,True
+2377890,Windwalker,"Oct 20, 2023",0 - 20000,0,0.0,0,0,0,0,Rev Dev Studios,N/A,"Action,Adventure,Casual,Indie,RPG,Free To Play",2023-10-20,2023,10,0,20000,10000.0,True,True,0,,False,False,True
 3817600,Delivery Up Together,"Sep 30, 2025",0 - 20000,0,4.19,0,0,0,0,Artem Breineng,Artem Breineng,"Action,Adventure,Indie,Simulation",2025-09-30,2025,9,0,20000,10000.0,True,False,0,,False,False,True
 3183400,Creator-initial,"Feb 27, 2025",0 - 20000,0,0.99,0,2,0,0,icon123,icon123,"Adventure,Casual,Indie,Simulation,Strategy",2025-02-27,2025,2,0,20000,10000.0,True,False,2,,False,False,True
 3171620,Burger Wars,"Oct 24, 2024",0 - 0,0,0.0,0,0,0,0,Tonytodo,Happy Chick,"RPG,Free To Play,Early Access",2024-10-24,2024,10,0,0,0.0,False,True,0,,False,False,True
@@ -57362,7 +57362,7 @@ AppID,Name,Release date,Estimated owners,Peak CCU,Price,Metacritic score,Positiv
 859660,Discs of Steel Party,"Oct 15, 2018",0 - 20000,0,3.99,0,3,0,0,Wombatgames,Wombatgames,"Action,Indie,Racing,Sports",2018-10-15,2018,10,0,20000,10000.0,True,False,3,,False,False,True
 4133400,SMBH : Super Massive Black Hole,"Dec 11, 2025",0 - 20000,0,3.99,0,0,0,0,てづくりギンガ,てづくりギンガ,"Casual,Indie",2025-12-11,2025,12,0,20000,10000.0,True,False,0,,False,False,True
 1878300,Animaddicts,"Feb 9, 2024",0 - 20000,0,1.99,0,5,12,0,Crossplatform,Indie Games Publisher,"Action,Adventure,Indie",2024-02-09,2024,2,0,20000,10000.0,True,False,17,,False,False,True
-1136100,Mousegun,"Sep 20, 2019",0 - 20000,0,5.99,0,11,1,0,Silvermedal Games,,"Action,Indie",2019-09-20,2019,9,0,20000,10000.0,True,False,12,,False,False,True
+1136100,Mousegun,"Sep 20, 2019",0 - 20000,0,5.99,0,11,1,0,Silvermedal Games,None,"Action,Indie",2019-09-20,2019,9,0,20000,10000.0,True,False,12,,False,False,True
 577940,Killer Instinct,"Sep 27, 2017",200000 - 500000,40,0.0,0,4559,678,718,Iron Galaxy Studios,Xbox Game Studios,"Action,Free To Play",2017-09-27,2017,9,200000,500000,350000.0,True,True,5237,0.8705365667366813,False,False,True
 946110,Future Love Space Machine : Glimmer Deck,"Apr 7, 2020",0 - 20000,1,10.49,0,0,0,81,Ripened Peach Entertainment,Ripened Peach Entertainment,"Adventure,Casual,Indie,Simulation",2020-04-07,2020,4,0,20000,10000.0,True,False,0,,False,False,True
 993750,Girls & sweets,"Dec 24, 2018",0 - 20000,0,0.99,0,3,10,0,Multiblender Games,Multiblender Games,Indie,2018-12-24,2018,12,0,20000,10000.0,True,False,13,,False,False,True
@@ -58437,7 +58437,7 @@ AppID,Name,Release date,Estimated owners,Peak CCU,Price,Metacritic score,Positiv
 2276030,Colors’ Heartbeat,"Feb 27, 2023",0 - 20000,0,8.99,0,0,1,0,Cose Soft,Cose Soft,"Indie,RPG",2023-02-27,2023,2,0,20000,10000.0,True,False,1,,False,False,True
 2320500,Chloé’s Requiem -encore-,"Jun 20, 2023",0 - 20000,1,3.99,0,119,12,0,buriki clock,Annulus,Adventure,2023-06-20,2023,6,0,20000,10000.0,True,False,131,0.9083969465648855,False,False,True
 3199440,Security: Stories by the fans,"Oct 7, 2024",0 - 0,0,0.0,0,0,0,0,Professional Villains,Professional Villains,"Action,Adventure,Casual,Indie,Simulation,Free To Play",2024-10-07,2024,10,0,0,0.0,False,True,0,,False,False,True
-1097780,We Met in May,"Sep 30, 2019",0 - 20000,0,4.99,0,26,0,0,"Nina Freeman,Jake Jefferies,Ryan Yoshikami",,Indie,2019-09-30,2019,9,0,20000,10000.0,True,False,26,1.0,False,False,True
+1097780,We Met in May,"Sep 30, 2019",0 - 20000,0,4.99,0,26,0,0,"Nina Freeman,Jake Jefferies,Ryan Yoshikami",n/a,Indie,2019-09-30,2019,9,0,20000,10000.0,True,False,26,1.0,False,False,True
 4058310,Neon Paddles: Revenge of the Ball Playtest,"Sep 27, 2025",0 - 0,0,0.0,0,0,0,0,,,,2025-09-27,2025,9,0,0,0.0,False,True,0,,True,False,False
 2998590,MAZEING,"Jun 20, 2024",0 - 20000,0,0.55,0,10,0,0,Finogenov Andrey,Finogenov Andrey,"Casual,Indie,Strategy",2024-06-20,2024,6,0,20000,10000.0,True,False,10,,False,False,True
 972180,Geno The Fallen King,"Jan 18, 2020",0 - 20000,0,2.49,0,11,2,0,Zeta bit,Zeta bit,"Action,Adventure,Indie",2020-01-18,2020,1,0,20000,10000.0,True,False,13,,False,False,True
@@ -64075,7 +64075,7 @@ AppID,Name,Release date,Estimated owners,Peak CCU,Price,Metacritic score,Positiv
 1597310,Airship: Kingdoms Adrift,"Sep 21, 2023",50000 - 100000,16,16.49,0,606,222,276,Revolution Industry,"indie.io,Gamersky Games","Action,Adventure,RPG,Simulation,Strategy",2023-09-21,2023,9,50000,100000,75000.0,True,False,828,0.7318840579710145,False,False,True
 2012610,Age of Undead,"Jul 26, 2022",0 - 20000,0,15.99,0,70,24,23,Insane Dreamers,Insane Dreamers,Strategy,2022-07-26,2022,7,0,20000,10000.0,True,False,94,0.7446808510638298,False,False,True
 1082430,Before Your Eyes,"Apr 8, 2021",200000 - 500000,23,1.99,0,17136,363,124,GoodbyeWorld Games,Skybound Games,"Adventure,Indie",2021-04-08,2021,4,200000,500000,350000.0,True,False,17499,0.9792559574832848,False,False,True
-1993730,Holy Journey of Salvation,"Jun 18, 2023",0 - 20000,0,2.99,0,2,1,0,Username: hislittlecuzin,,"Action,Adventure,Casual,Indie",2023-06-18,2023,6,0,20000,10000.0,True,False,3,,False,False,True
+1993730,Holy Journey of Salvation,"Jun 18, 2023",0 - 20000,0,2.99,0,2,1,0,Username: hislittlecuzin,None,"Action,Adventure,Casual,Indie",2023-06-18,2023,6,0,20000,10000.0,True,False,3,,False,False,True
 3974570,Scuff Slayer,"Sep 29, 2025",0 - 0,0,0.83,0,0,0,0,"Hu100,Pedro_offline,Luizin09,Senhortodi",Hu100,"Action,Adventure,Indie,RPG",2025-09-29,2025,9,0,0,0.0,False,False,0,,False,False,True
 3264250,Knights of the Apocalypse,"Nov 12, 2025",0 - 20000,0,12.49,0,1,0,0,Sirius Morning Star,Assassin Star,"Action,RPG",2025-11-12,2025,11,0,20000,10000.0,True,False,1,,False,False,True
 387060,Earth Overclocked,"Dec 4, 2015",20000 - 50000,0,0.99,0,156,36,366,Chronicle Bench,Chronicle Bench,"Action,Adventure,Indie",2015-12-04,2015,12,20000,50000,35000.0,True,False,192,0.8125,False,False,True
@@ -65834,7 +65834,7 @@ AppID,Name,Release date,Estimated owners,Peak CCU,Price,Metacritic score,Positiv
 2328840,The First Mine,"Oct 30, 2025",0 - 20000,0,2.99,0,0,0,0,Stefan Böttcher,Stefan Böttcher,"Casual,Indie,Strategy",2025-10-30,2025,10,0,20000,10000.0,True,False,0,,False,False,True
 3733380,The House Below,"Jun 4, 2025",0 - 20000,0,0.99,0,0,0,0,MrPenguin437,MrPenguin437,Indie,2025-06-04,2025,6,0,20000,10000.0,True,False,0,,False,False,True
 516890,Alchemic Jousts,"Dec 16, 2016",20000 - 50000,0,8.99,0,37,6,233,Lunatic Pixels,Lunatic Pixels,"Action,Casual,Indie,Strategy",2016-12-16,2016,12,20000,50000,35000.0,True,False,43,0.8604651162790697,False,False,True
-2335920,Brutal Bullet Hell RPG,"Mar 20, 2023",0 - 20000,0,0.99,0,1,0,0,Tsaongames,,"Indie,RPG",2023-03-20,2023,3,0,20000,10000.0,True,False,1,,False,False,True
+2335920,Brutal Bullet Hell RPG,"Mar 20, 2023",0 - 20000,0,0.99,0,1,0,0,Tsaongames,None,"Indie,RPG",2023-03-20,2023,3,0,20000,10000.0,True,False,1,,False,False,True
 2999940,Bankshot Launchers,"Jul 15, 2024",0 - 20000,0,6.99,0,4,0,0,Coltforge,Coltforge,"Action,Casual,Indie,Early Access",2024-07-15,2024,7,0,20000,10000.0,True,False,4,,False,False,True
 815370,Green Hell,"Sep 5, 2019",2000000 - 5000000,1656,2.49,78,69304,11300,1147,Creepy Jar,Creepy Jar,"Action,Adventure,Indie,Simulation",2019-09-05,2019,9,2000000,5000000,3500000.0,True,False,80604,0.8598084462309563,False,False,True
 2081180,SquishCraft,"Jul 27, 2022",0 - 20000,1,4.12,0,117,5,265,bcat112a,bcat112a,"Casual,Indie",2022-07-27,2022,7,0,20000,10000.0,True,False,122,0.9590163934426229,False,False,True
@@ -66484,7 +66484,7 @@ AppID,Name,Release date,Estimated owners,Peak CCU,Price,Metacritic score,Positiv
 2688530,Rank · Boss · Bullets,"Dec 11, 2023",0 - 20000,0,1.99,0,0,0,0,Shadowblue,Shadowblue,Action,2023-12-11,2023,12,0,20000,10000.0,True,False,0,,False,False,True
 2658840,Carsick Carventure,"Dec 7, 2023",0 - 20000,0,0.0,0,0,0,0,Carsick Carventure,Petr Šimůnek,"Action,Casual,Indie,Racing,Sports,Early Access",2023-12-07,2023,12,0,20000,10000.0,True,True,0,,False,False,True
 3193510,The Ghost of Redstone Manor,"Oct 22, 2024",0 - 20000,0,1.99,0,0,0,0,Bashevis,Bashevis,"Adventure,Indie",2024-10-22,2024,10,0,20000,10000.0,True,False,0,,False,False,True
-1642480,The phenomenon of Edgar Allan Poe 1/2,"Nov 1, 2021",0 - 20000,0,1.5,0,1,0,0,Team Edgar Allan Poe Videogames,,"Casual,Indie",2021-11-01,2021,11,0,20000,10000.0,True,False,1,,False,False,True
+1642480,The phenomenon of Edgar Allan Poe 1/2,"Nov 1, 2021",0 - 20000,0,1.5,0,1,0,0,Team Edgar Allan Poe Videogames,NA,"Casual,Indie",2021-11-01,2021,11,0,20000,10000.0,True,False,1,,False,False,True
 1526230,VR HENTAI DATE,"Feb 6, 2021",0 - 20000,0,6.29,0,0,0,13,Hentai VR Studios,Hentai VR Studios,Simulation,2021-02-06,2021,2,0,20000,10000.0,True,False,0,,False,False,True
 4016890,Malaysian Dominatrixes Are the Best,"Oct 6, 2025",0 - 20000,0,0.99,0,0,0,0,Bully Revenge Studios,Bully Revenge Studios,"Indie,Simulation",2025-10-06,2025,10,0,20000,10000.0,True,False,0,,False,False,True
 1649960,Erotic Jigsaw Puzzle 2,"May 27, 2021",0 - 20000,0,0.89,0,0,0,0,EGC Games,EGC Games,"Casual,Indie",2021-05-27,2021,5,0,20000,10000.0,True,False,0,,False,False,True
@@ -68814,7 +68814,7 @@ AppID,Name,Release date,Estimated owners,Peak CCU,Price,Metacritic score,Positiv
 3417500,KILLDOZER,"Mar 1, 2025",0 - 20000,0,19.99,0,35,10,0,Rename For Value,Reekid entertainment pty ltd,"Action,Indie,Simulation,Strategy,Early Access",2025-03-01,2025,3,0,20000,10000.0,True,False,45,0.7777777777777778,False,False,True
 2268540,Ragdoll: Fall and Destroy,"Feb 1, 2023",0 - 20000,0,0.99,0,27,14,0,Ilya Oblomov,Ilya Oblomov,"Action,Casual,Indie,Simulation",2023-02-01,2023,2,0,20000,10000.0,True,False,41,0.6585365853658537,False,False,True
 728610,Willowisp VR,"Nov 13, 2017",0 - 20000,0,4.99,0,2,0,0,Will Petillo,Will Petillo,"Action,Indie,Early Access",2017-11-13,2017,11,0,20000,10000.0,True,False,2,,False,False,True
-2330140,Run On Home,"Mar 21, 2023",0 - 20000,0,0.0,0,0,0,0,TheZoneWalker,,Casual,2023-03-21,2023,3,0,20000,10000.0,True,True,0,,False,False,True
+2330140,Run On Home,"Mar 21, 2023",0 - 20000,0,0.0,0,0,0,0,TheZoneWalker,N/A,Casual,2023-03-21,2023,3,0,20000,10000.0,True,True,0,,False,False,True
 356170,Tile Rider,"Jun 4, 2015",0 - 20000,0,3.99,0,10,5,231,7 Soft Pillows,7 Soft Pillows,"Action,Adventure,Indie,Racing",2015-06-04,2015,6,0,20000,10000.0,True,False,15,,False,False,True
 966870,SinVR,"Dec 21, 2018",0 - 20000,1,0.0,0,0,0,7301,SinVR,SinVR,"Simulation,Free To Play",2018-12-21,2018,12,0,20000,10000.0,True,True,0,,False,False,True
 3324420,Executioner,"Aug 14, 2025",0 - 20000,0,0.99,0,0,0,0,Kane Entertainment,Kane Entertainment,"Action,Indie",2025-08-14,2025,8,0,20000,10000.0,True,False,0,,False,False,True
@@ -70783,7 +70783,7 @@ AppID,Name,Release date,Estimated owners,Peak CCU,Price,Metacritic score,Positiv
 335190,200% Mixed Juice!,"Oct 23, 2015",100000 - 200000,1,3.49,0,671,255,219,Orange_Juice,Fruitbat Factory,"Adventure,Indie,RPG",2015-10-23,2015,10,100000,200000,150000.0,True,False,926,0.724622030237581,False,False,True
 3176560,[Southern Fjords] Newspaper Day,"Nov 11, 2024",0 - 20000,0,1.99,0,57,25,0,Southern Fjords Games,Southern Fjords Games,"Adventure,Casual,Indie",2024-11-11,2024,11,0,20000,10000.0,True,False,82,0.6951219512195121,False,False,True
 2167930,Sweet Holiday Jigsaws: Trick or Treat,"Nov 24, 2022",0 - 20000,0,4.99,0,0,0,0,Graphium Studio,Denda Games,"Adventure,Casual,Indie",2022-11-24,2022,11,0,20000,10000.0,True,False,0,,False,False,True
-1623310,Empire Chronicles,"Sep 21, 2023",20000 - 50000,3,8.99,0,27,2,0,"Cris Litvin,Hoang Le",,"Adventure,Indie,RPG",2023-09-21,2023,9,20000,50000,35000.0,True,False,29,0.9310344827586207,False,False,True
+1623310,Empire Chronicles,"Sep 21, 2023",20000 - 50000,3,8.99,0,27,2,0,"Cris Litvin,Hoang Le",N/A,"Adventure,Indie,RPG",2023-09-21,2023,9,20000,50000,35000.0,True,False,29,0.9310344827586207,False,False,True
 1901780,Routine Feat,"May 11, 2022",0 - 20000,1,4.49,0,87,10,0,sad3d,ИЛЬЯМАЗО,"Adventure,Indie,Simulation",2022-05-11,2022,5,0,20000,10000.0,True,False,97,0.8969072164948454,False,False,True
 2749300,DarkHospital,"Feb 12, 2024",0 - 20000,0,2.99,0,0,0,0,ryuukyuushi,Ryuukyuushi Company,Indie,2024-02-12,2024,2,0,20000,10000.0,True,False,0,,False,False,True
 2018530,Fanatic Zeal,"Jun 24, 2022",0 - 0,0,0.0,0,0,0,0,EtaOnm256,EtaOnm256,Action,2022-06-24,2022,6,0,0,0.0,False,True,0,,False,False,True
@@ -70851,7 +70851,7 @@ AppID,Name,Release date,Estimated owners,Peak CCU,Price,Metacritic score,Positiv
 2858050,Muchi Muchi SEXTRA,"Mar 28, 2024",0 - 20000,0,3.49,0,0,0,4,ぬるぬる坊主,ぬるぬる坊主,Adventure,2024-03-28,2024,3,0,20000,10000.0,True,False,0,,False,False,True
 3066910,SEX Massage 2 🔞,"Aug 17, 2024",0 - 0,0,4.19,0,0,0,0,BanzaiProject,BanzaiProject,"Casual,RPG,Simulation",2024-08-17,2024,8,0,0,0.0,False,False,0,,False,False,True
 916840,The Walking Dead: Saints & Sinners,"Jan 23, 2020",500000 - 1000000,26,9.99,0,8321,1273,831,Skydance Interactive,Skydance Interactive,"Action,Adventure,Indie,RPG,Simulation,Strategy",2020-01-23,2020,1,500000,1000000,750000.0,True,False,9594,0.8673129038982698,False,False,True
-600660,Kimmy,"Apr 18, 2017",0 - 20000,0,9.99,0,60,9,20,Star Maid Games,,Indie,2017-04-18,2017,4,0,20000,10000.0,True,False,69,0.8695652173913043,False,False,True
+600660,Kimmy,"Apr 18, 2017",0 - 20000,0,9.99,0,60,9,20,Star Maid Games,N/A,Indie,2017-04-18,2017,4,0,20000,10000.0,True,False,69,0.8695652173913043,False,False,True
 1117980,Asdivine Kamura,"Oct 9, 2019",0 - 20000,0,7.49,0,7,0,0,Exe Create Inc.,KEMCO,"Adventure,Casual,RPG,Simulation",2019-10-09,2019,10,0,20000,10000.0,True,False,7,,False,False,True
 818430,BurningBridges VR,"Apr 26, 2018",20000 - 50000,0,0.99,0,1,2,0,"Cécile Amstad,James Lennon,Lindsay Orsini,Himanshu Chaudhary,Hunter Kyle",Amstad Digital,"Adventure,Casual,Indie",2018-04-26,2018,4,20000,50000,35000.0,True,False,3,,False,False,True
 1691490,Elemental colossus,"May 25, 2025",0 - 20000,0,2.24,0,2,0,0,Gordun Studio,Gordun Studio,"Casual,Indie,Strategy",2025-05-25,2025,5,0,20000,10000.0,True,False,2,,False,False,True
@@ -70952,7 +70952,7 @@ AppID,Name,Release date,Estimated owners,Peak CCU,Price,Metacritic score,Positiv
 754850,The Spy Who Shrunk Me,"Jun 14, 2019",50000 - 100000,0,2.49,0,91,28,76,Catland,"Catland,Adjective Animal","Action,Adventure,Indie",2019-06-14,2019,6,50000,100000,75000.0,True,False,119,0.7647058823529411,False,False,True
 2251080,TeamPunk,"Jan 20, 2023",0 - 20000,0,0.0,0,27,0,0,AstroDutch Studio,AstroDutch Studio,"Action,Adventure,Casual,Free To Play",2023-01-20,2023,1,0,20000,10000.0,True,True,27,1.0,False,False,True
 1442300,Rags to Dishes,"Nov 11, 2020",0 - 20000,0,4.99,0,144,10,0,Novity,Novity,"Casual,Indie,Simulation",2020-11-11,2020,11,0,20000,10000.0,True,False,154,0.935064935064935,False,False,True
-948340,Journey Through Memories,"Oct 20, 2018",0 - 20000,0,0.99,0,5,1,0,"Niken Hertanto,Inkan Hertanto,Juan Rosales,Runze (Eric) Guo,Patrick Kagel",,Indie,2018-10-20,2018,10,0,20000,10000.0,True,False,6,,False,False,True
+948340,Journey Through Memories,"Oct 20, 2018",0 - 20000,0,0.99,0,5,1,0,"Niken Hertanto,Inkan Hertanto,Juan Rosales,Runze (Eric) Guo,Patrick Kagel",N/A,Indie,2018-10-20,2018,10,0,20000,10000.0,True,False,6,,False,False,True
 1596360,Unnatural Investigations,"Mar 23, 2025",0 - 20000,0,1.99,0,4,4,0,Dimension Unknown Studio,Dimension Unknown Studio,"Action,Indie",2025-03-23,2025,3,0,20000,10000.0,True,False,8,,False,False,True
 806900,Them Bombs,"Jul 10, 2019",20000 - 50000,0,2.19,0,66,3,165,Yellow Dot,Yellow Dot,"Casual,Indie",2019-07-10,2019,7,20000,50000,35000.0,True,False,69,0.9565217391304348,False,False,True
 517670,Cowbots and Aliens,"Dec 24, 2023",0 - 20000,0,19.99,0,82,17,0,"Wizard Games Inc,Chicken Waffle",Chicken Waffle,"Action,Adventure,Casual,Indie",2023-12-24,2023,12,0,20000,10000.0,True,False,99,0.8282828282828283,False,False,True
@@ -71835,7 +71835,7 @@ AppID,Name,Release date,Estimated owners,Peak CCU,Price,Metacritic score,Positiv
 880800,AKAI NOROI,"Jul 24, 2020",20000 - 50000,0,12.99,0,15,15,0,Aza Game Studio,Aza Game Studio,Indie,2020-07-24,2020,7,20000,50000,35000.0,True,False,30,0.5,False,False,True
 828320,Grid Clash VR,"Sep 4, 2019",0 - 20000,0,8.99,0,13,4,0,Great Boolean,Great Boolean,"Casual,Indie,Sports,Early Access",2019-09-04,2019,9,0,20000,10000.0,True,False,17,,False,False,True
 3035360,Hop 'n' Marty,"Jan 10, 2025",0 - 20000,0,5.99,0,20,0,0,Evilkookey Games,Evilkookey Games,"Action,Adventure,Casual,Indie",2025-01-10,2025,1,0,20000,10000.0,True,False,20,1.0,False,False,True
-1441830,The Wizard Game,"Nov 27, 2020",20000 - 50000,0,1.24,0,4,0,0,Rory Lambert,,"Action,Casual,Indie",2020-11-27,2020,11,20000,50000,35000.0,True,False,4,,False,False,True
+1441830,The Wizard Game,"Nov 27, 2020",20000 - 50000,0,1.24,0,4,0,0,Rory Lambert,None,"Action,Casual,Indie",2020-11-27,2020,11,20000,50000,35000.0,True,False,4,,False,False,True
 892160,BARE BOOB BRAWLERZ: POWER CLAW,"Oct 22, 2019",0 - 20000,0,9.99,0,0,0,0,X-MiGuPLAY,"X-MiGuPLAY, LLC","Casual,Indie",2019-10-22,2019,10,0,20000,10000.0,True,False,0,,False,False,True
 1548940,RUN: The world in-between,"Apr 14, 2022",0 - 20000,0,1.49,0,159,13,5,Team RUN,"Team RUN,PID Games,Flying Oak Games","Action,Adventure,Indie",2022-04-14,2022,4,0,20000,10000.0,True,False,172,0.9244186046511628,False,False,True
 33770,Drakensang: The River of Time,"Feb 16, 2011",50000 - 100000,1,3.99,0,308,76,156,DTP,Cosmi/ValuSoft,RPG,2011-02-16,2011,2,50000,100000,75000.0,True,False,384,0.8020833333333334,False,False,False
@@ -72740,7 +72740,7 @@ AppID,Name,Release date,Estimated owners,Peak CCU,Price,Metacritic score,Positiv
 834410,Hacker News Reader,"May 24, 2018",0 - 20000,0,0.0,0,18,8,0,Gametroleum,Gametroleum,"Education,Utilities",2018-05-24,2018,5,0,20000,10000.0,True,True,26,0.6923076923076923,False,True,False
 1655850,Vacation Adventures: Park Ranger 6,"Jul 6, 2021",20000 - 50000,0,6.99,0,2,1,0,Casual Arts,Casual Arts,Casual,2021-07-06,2021,7,20000,50000,35000.0,True,False,3,,False,False,True
 1322080,Marshall Mellow,"Jun 26, 2020",0 - 20000,0,4.99,0,2,0,0,TJ Lagasse,Indie,"Casual,Indie",2020-06-26,2020,6,0,20000,10000.0,True,False,2,,False,False,True
-2409490,Blue Man Adventure,"May 26, 2023",20000 - 50000,0,0.99,0,1,0,0,Alan Lin,,"Casual,Indie,RPG",2023-05-26,2023,5,20000,50000,35000.0,True,False,1,,False,False,True
+2409490,Blue Man Adventure,"May 26, 2023",20000 - 50000,0,0.99,0,1,0,0,Alan Lin,N/A,"Casual,Indie,RPG",2023-05-26,2023,5,20000,50000,35000.0,True,False,1,,False,False,True
 2513220,Match War,"Jul 27, 2023",0 - 20000,0,0.49,0,0,1,0,King Kong,King Kong Gaming,"Casual,Indie,Strategy",2023-07-27,2023,7,0,20000,10000.0,True,False,1,,False,False,True
 2191230,sunny-place-2,"Nov 30, 2022",0 - 20000,0,2.16,0,8,0,0,tjern,tjern,"Action,Early Access",2022-11-30,2022,11,0,20000,10000.0,True,False,8,,False,False,True
 1318030,Fractal Alchemist,"May 27, 2020",0 - 20000,0,19.99,0,24,3,0,San Base,San Base,"Simulation,Design & Illustration,Education,Software Training,Utilities",2020-05-27,2020,5,0,20000,10000.0,True,False,27,0.8888888888888888,False,False,True
@@ -75088,7 +75088,7 @@ AppID,Name,Release date,Estimated owners,Peak CCU,Price,Metacritic score,Positiv
 1141950,Sex & Gun PC,"Sep 9, 2019",0 - 20000,0,4.64,0,0,0,0,VR-EXODUS,VR-EXODUS,"Action,Adventure,Simulation",2019-09-09,2019,9,0,20000,10000.0,True,False,0,,False,False,True
 1382180,Escape Knox Manor,"Oct 16, 2020",0 - 20000,0,6.99,0,3,0,0,JTA Games,JTA Games,"Indie,Simulation",2020-10-16,2020,10,0,20000,10000.0,True,False,3,,False,False,True
 973060,恶魔迷宫 2 |Evil Maze 2 | 惡魔迷宮 2,"Mar 8, 2019",0 - 20000,1,4.99,0,69,35,675,ZOV GAME STUDIO,ZOV GAME STUDIO,"Action,Adventure,Indie,RPG,Strategy",2019-03-08,2019,3,0,20000,10000.0,True,False,104,0.6634615384615384,False,False,True
-2506900,Gobs and Gods,"Jul 19, 2024",20000 - 50000,1,8.99,0,67,4,47,"Alexandre Gilotte,Thierry Gilotte",,"Adventure,Indie,RPG,Strategy",2024-07-19,2024,7,20000,50000,35000.0,True,False,71,0.9436619718309859,False,False,True
+2506900,Gobs and Gods,"Jul 19, 2024",20000 - 50000,1,8.99,0,67,4,47,"Alexandre Gilotte,Thierry Gilotte",None,"Adventure,Indie,RPG,Strategy",2024-07-19,2024,7,20000,50000,35000.0,True,False,71,0.9436619718309859,False,False,True
 2165720,Monsters of Seabrook,"Feb 17, 2023",0 - 20000,0,9.99,0,2,4,0,Little_Amethyst,Little_Amethyst,"Adventure,Casual,Indie,RPG",2023-02-17,2023,2,0,20000,10000.0,True,False,6,,False,False,True
 692680,Don't Explode,"Oct 15, 2017",0 - 20000,0,0.79,0,6,1,0,Eldritch Heart Studio,Eldritch Heart Studio,"Action,Casual,Indie",2017-10-15,2017,10,0,20000,10000.0,True,False,7,,False,False,True
 3287460,Dark Assassin: Trial Chambers,"Nov 8, 2024",0 - 0,0,0.0,0,0,0,0,Blaze Link,Blaze Link,"Action,Indie,Free To Play",2024-11-08,2024,11,0,0,0.0,False,True,0,,False,False,True
@@ -77091,7 +77091,7 @@ AppID,Name,Release date,Estimated owners,Peak CCU,Price,Metacritic score,Positiv
 2320,Quake II,"Aug 3, 2007",1000000 - 2000000,80,3.99,0,8821,407,374,"id Software,Nightdive Studios,MachineGames",Bethesda Softworks,Action,2007-08-03,2007,8,1000000,2000000,1500000.0,True,False,9228,0.9558951018638925,False,False,False
 2573190,Battle zombie,"Sep 12, 2023",0 - 20000,0,49.99,0,3,3,0,chen youzhen,chen youzhen,"Adventure,Strategy",2023-09-12,2023,9,0,20000,10000.0,True,False,6,,False,False,True
 2510050,Plant Gallery: A Short Botanic Experience,"Mar 7, 2024",0 - 0,0,0.0,0,0,0,0,Buitenwerk Games,Buitenwerk Games,"Simulation,Free To Play",2024-03-07,2024,3,0,0,0.0,False,True,0,,False,False,True
-2090040,Odium,"Oct 21, 2022",0 - 0,0,0.0,0,0,0,0,Odium team,,"Action,Indie",2022-10-21,2022,10,0,0,0.0,False,True,0,,False,False,True
+2090040,Odium,"Oct 21, 2022",0 - 0,0,0.0,0,0,0,0,Odium team,None,"Action,Indie",2022-10-21,2022,10,0,0,0.0,False,True,0,,False,False,True
 3506330,The Judge,"Jun 22, 2025",0 - 20000,0,2.49,0,0,0,0,Team Syukino,Team Syukino,Casual,2025-06-22,2025,6,0,20000,10000.0,True,False,0,,False,False,True
 601870,Biotoxin: The Dark Days,"Mar 2, 2017",0 - 20000,0,2.99,0,15,10,203,Fivesyounger Development,Fivesyounger Development,"Violent,Gore,Action,Adventure,Indie",2017-03-02,2017,3,0,20000,10000.0,True,False,25,0.6,False,False,True
 3852930,Fishplay,"Jul 31, 2025",0 - 20000,0,8.99,0,0,0,0,Ligensoft Inc.,Ligensoft Inc.,"Indie,Simulation",2025-07-31,2025,7,0,20000,10000.0,True,False,0,,False,False,True
@@ -77981,7 +77981,7 @@ AppID,Name,Release date,Estimated owners,Peak CCU,Price,Metacritic score,Positiv
 3143570,Holy Valkyrie EXS-TiA: Concerto 1,"Nov 25, 2025",0 - 0,0,19.99,0,0,0,0,Lusterise,Shiravune,"Action,Adventure,Casual",2025-11-25,2025,11,0,0,0.0,False,False,0,,False,False,True
 814320,Arkady Survive,"May 24, 2019",0 - 20000,0,0.99,0,7,2,0,Digital Vitamin,Digital Vitamin,"Casual,Indie,Simulation",2019-05-24,2019,5,0,20000,10000.0,True,False,9,,False,False,True
 2177710,Missing Pictures : Catherine Hardwicke,"Dec 1, 2022",0 - 20000,0,0.0,0,8,2,0,"AtlasV,Serendipity Films,Wild Fang Films,Giioii,Vertical",ARTE France,"Casual,Indie",2022-12-01,2022,12,0,20000,10000.0,True,True,10,,False,False,True
-2791950,Caldera,"Feb 15, 2024",0 - 20000,0,4.99,0,0,1,0,Robert William Bonner,,"Casual,Indie,RPG,Simulation,Early Access",2024-02-15,2024,2,0,20000,10000.0,True,False,1,,False,False,True
+2791950,Caldera,"Feb 15, 2024",0 - 20000,0,4.99,0,0,1,0,Robert William Bonner,NA,"Casual,Indie,RPG,Simulation,Early Access",2024-02-15,2024,2,0,20000,10000.0,True,False,1,,False,False,True
 3073900,SLACKJAW,"Aug 8, 2025",0 - 20000,0,5.39,0,0,0,72,Nostromo Interactive,Nostromo Interactive,"Adventure,Indie,Simulation",2025-08-08,2025,8,0,20000,10000.0,True,False,0,,False,False,True
 2762940,Ninja Infiltration,"Feb 16, 2024",0 - 20000,0,1.19,0,0,0,0,OneCoin,Saikey Studios,"Action,Adventure,Indie,RPG",2024-02-16,2024,2,0,20000,10000.0,True,False,0,,False,False,True
 334310,Plebby Quest: The Crusades,"Apr 8, 2020",500000 - 1000000,28,3.99,78,2414,398,1356,PiedPipers Team,NEOWIZ,"Action,Adventure,Casual,Indie,RPG,Simulation,Strategy",2020-04-08,2020,4,500000,1000000,750000.0,True,False,2812,0.8584637268847796,False,False,True
@@ -79125,7 +79125,7 @@ AppID,Name,Release date,Estimated owners,Peak CCU,Price,Metacritic score,Positiv
 3989410,Shablon: Color Patterns,"Sep 22, 2025",0 - 0,0,4.99,0,0,0,0,Bojan Miros,Bojan Miros,"Casual,Indie",2025-09-22,2025,9,0,0,0.0,False,False,0,,False,False,True
 1946810,心Soul,"Jun 17, 2022",0 - 20000,0,2.99,0,10,3,0,UU Games,UU Games,"Adventure,Indie,RPG",2022-06-17,2022,6,0,20000,10000.0,True,False,13,,False,False,True
 3425710,未来之战 Playtest,"Jan 8, 2025",0 - 0,0,0.0,0,0,0,0,,,,2025-01-08,2025,1,0,0,0.0,False,True,0,,True,False,False
-2789510,FlightTracker3D,"Feb 6, 2024",0 - 20000,0,2.49,0,10,1,0,ClickPhase,,Utilities,2024-02-06,2024,2,0,20000,10000.0,True,False,11,,False,True,False
+2789510,FlightTracker3D,"Feb 6, 2024",0 - 20000,0,2.49,0,10,1,0,ClickPhase,N/A,Utilities,2024-02-06,2024,2,0,20000,10000.0,True,False,11,,False,True,False
 889090,Love Witches,"Nov 22, 2025",0 - 20000,0,4.99,0,0,0,0,Nad0eda,Nad0eda,"Adventure,Casual,Indie,Simulation",2025-11-22,2025,11,0,20000,10000.0,True,False,0,,False,False,True
 3442890,Can No One Hear Me?,"Jan 27, 2025",0 - 20000,0,1.99,0,1,0,0,PoppKeys Games,PoppKeys Games,Casual,2025-01-27,2025,1,0,20000,10000.0,True,False,1,,False,False,True
 2200410,Tales from Candleforth,"Apr 30, 2024",0 - 20000,1,4.79,0,130,15,163,Under the Bed Games,Feardemic,"Adventure,Casual,Indie",2024-04-30,2024,4,0,20000,10000.0,True,False,145,0.896551724137931,False,False,True
@@ -80084,7 +80084,7 @@ AppID,Name,Release date,Estimated owners,Peak CCU,Price,Metacritic score,Positiv
 1908900,RogueClick,"Mar 2, 2022",0 - 20000,0,0.59,0,12,7,0,Chrysolite Software,Chrysolite Software,"Action,Casual,Indie,RPG",2022-03-02,2022,3,0,20000,10000.0,True,False,19,,False,False,True
 873810,Cars Arena,"Nov 6, 2018",20000 - 50000,0,0.0,0,14,9,0,PixelPlex,PixelPlex,"Action,Free To Play,Indie,Early Access",2018-11-06,2018,11,20000,50000,35000.0,True,True,23,0.6086956521739131,False,False,True
 1076500,Valgrave: Immortal Plains,"Feb 7, 2020",20000 - 50000,0,0.0,0,787,153,0,Edenic Era LLC,Edenic Era LLC,"Action,Free To Play,Indie,Massively Multiplayer,Strategy",2020-02-07,2020,2,20000,50000,35000.0,True,True,940,0.8372340425531914,False,False,True
-610740,SuperCluster: Void,"May 15, 2017",0 - 20000,0,4.99,0,18,4,0,Logan McClure,,"Adventure,Indie,RPG",2017-05-15,2017,5,0,20000,10000.0,True,False,22,0.8181818181818182,False,False,True
+610740,SuperCluster: Void,"May 15, 2017",0 - 20000,0,4.99,0,18,4,0,Logan McClure,None,"Adventure,Indie,RPG",2017-05-15,2017,5,0,20000,10000.0,True,False,22,0.8181818181818182,False,False,True
 3108960,Through the Galaxy,"Sep 2, 2024",0 - 20000,0,6.99,0,0,0,0,Digital Datschi,Birnchen Interactive GmbH,"Action,Indie,RPG",2024-09-02,2024,9,0,20000,10000.0,True,False,0,,False,False,True
 2272870,My First Horse: Adventures on Seahorse Island,"Apr 8, 2024",0 - 20000,0,7.99,0,13,3,0,Snick Snack Games,Snick Snack Games,"Adventure,Casual,Indie,Simulation,Sports",2024-04-08,2024,4,0,20000,10000.0,True,False,16,,False,False,True
 1538240,Youmu Konpaku & Dungeon of Lewd Creatures,"Jun 22, 2021",0 - 20000,0,20.99,0,0,0,0,The N Main Shop,DLsite,"Action,Indie",2021-06-22,2021,6,0,20000,10000.0,True,False,0,,False,False,True
@@ -82728,7 +82728,7 @@ AppID,Name,Release date,Estimated owners,Peak CCU,Price,Metacritic score,Positiv
 3648440,M.A.L.M.O : Scorched Earth,"Aug 15, 2025",0 - 0,0,0.0,0,0,0,0,potato_milki Presents,potato_milki,"Action,Adventure,Indie,Free To Play",2025-08-15,2025,8,0,0,0.0,False,True,0,,False,False,True
 2249150,Throwing Master Playtest,"Dec 13, 2022",0 - 0,0,0.0,0,0,0,0,,,,2022-12-13,2022,12,0,0,0.0,False,True,0,,True,False,False
 1382380,Aurora,"Oct 20, 2020",0 - 20000,0,0.0,0,19,4,0,Michel Coelho da Silveira,Michel Coelho da Silveira,"Adventure,Indie,RPG",2020-10-20,2020,10,0,20000,10000.0,True,True,23,0.8260869565217391,False,False,True
-2521460,Evasion from cluster 42,"Dec 31, 2023",0 - 20000,0,1.99,0,1,0,0,"Eric Behme,Oliver Müller",,"Action,Casual,Indie",2023-12-31,2023,12,0,20000,10000.0,True,False,1,,False,False,True
+2521460,Evasion from cluster 42,"Dec 31, 2023",0 - 20000,0,1.99,0,1,0,0,"Eric Behme,Oliver Müller",None,"Action,Casual,Indie",2023-12-31,2023,12,0,20000,10000.0,True,False,1,,False,False,True
 3672630,UMAMI Playtest,"Jul 18, 2025",0 - 0,0,0.0,0,0,0,0,,,,2025-07-18,2025,7,0,0,0.0,False,True,0,,True,False,False
 552160,Hade,"Dec 2, 2016",20000 - 50000,0,3.99,0,296,35,174,KirUn,KirUn,"Casual,Indie,Strategy",2016-12-02,2016,12,20000,50000,35000.0,True,False,331,0.8942598187311178,False,False,True
 1729190,Incubus Express,"Sep 27, 2022",0 - 20000,0,15.99,0,0,0,0,Studio Jigli,Studio Jigli,"Adventure,Casual,Indie",2022-09-27,2022,9,0,20000,10000.0,True,False,0,,False,False,True
@@ -84085,7 +84085,7 @@ AppID,Name,Release date,Estimated owners,Peak CCU,Price,Metacritic score,Positiv
 3152230,I commissioned some dogs 3,"Nov 15, 2024",0 - 20000,0,2.79,0,2,0,0,Follow the fun,I commissioned some series,"Casual,Indie",2024-11-15,2024,11,0,20000,10000.0,True,False,2,,False,False,True
 810230,Traum,"Mar 19, 2018",20000 - 50000,0,0.0,0,348,28,89,Ruskatuli,Ruskatuli,"Violent,Gore,Adventure,Free To Play,Indie",2018-03-19,2018,3,20000,50000,35000.0,True,True,376,0.925531914893617,False,False,True
 3312300,Maskared,"Nov 18, 2024",0 - 20000,0,0.99,0,4,0,0,Scintillant,Scintillant,"Casual,Indie",2024-11-18,2024,11,0,20000,10000.0,True,False,4,,False,False,True
-351450,Scribble Space,"Jun 1, 2015",50000 - 100000,0,1.99,0,62,40,178,Coty Getzelman,,"Action,Casual,Indie",2015-06-01,2015,6,50000,100000,75000.0,True,False,102,0.6078431372549019,False,False,True
+351450,Scribble Space,"Jun 1, 2015",50000 - 100000,0,1.99,0,62,40,178,Coty Getzelman,N/A,"Action,Casual,Indie",2015-06-01,2015,6,50000,100000,75000.0,True,False,102,0.6078431372549019,False,False,True
 2334390,CUBERUN,"May 1, 2023",0 - 20000,0,1.99,0,2,0,0,Gut Andrei,Ggames,"Action,Casual,Indie,Racing",2023-05-01,2023,5,0,20000,10000.0,True,False,2,,False,False,True
 3431800,JOI Lab PC,"Aug 29, 2025",0 - 20000,0,3.99,0,0,0,0,Caulino,Multisekai,"Action,Casual,Indie,Simulation,Sports",2025-08-29,2025,8,0,20000,10000.0,True,False,0,,False,False,True
 2520,Gumboy - Crazy Adventures™,"Dec 19, 2006",50000 - 100000,0,2.49,69,62,66,8,"CINEMAX, s.r.o.","CINEMAX, s.r.o.","Casual,Indie",2006-12-19,2006,12,50000,100000,75000.0,True,False,128,0.484375,False,False,False
@@ -84126,7 +84126,7 @@ AppID,Name,Release date,Estimated owners,Peak CCU,Price,Metacritic score,Positiv
 1259610,Virus Buster,"Mar 14, 2020",0 - 20000,0,0.75,0,0,0,0,GENIE,GENIE,Action,2020-03-14,2020,3,0,20000,10000.0,True,False,0,,False,False,True
 797400,Railroad Corporation,"Nov 18, 2019",200000 - 500000,156,5.39,0,1028,359,195,Corbie Games,Iceberg Interactive,"Simulation,Strategy",2019-11-18,2019,11,200000,500000,350000.0,True,False,1387,0.7411679884643114,False,False,True
 2229870,Command & Conquer™ Generals,"Mar 7, 2024",0 - 20000,121,0.0,0,0,0,158,EA Pacific,Electronic Arts,"Action,Strategy",2024-03-07,2024,3,0,20000,10000.0,True,True,0,,False,False,True
-2558560,Adventures in Anglonia,"Apr 15, 2024",0 - 0,0,0.0,0,0,0,0,BoyNamedCrow,,RPG,2024-04-15,2024,4,0,0,0.0,False,True,0,,False,False,True
+2558560,Adventures in Anglonia,"Apr 15, 2024",0 - 0,0,0.0,0,0,0,0,BoyNamedCrow,None,RPG,2024-04-15,2024,4,0,0,0.0,False,True,0,,False,False,True
 2190740,Gates of Zendocon,"Nov 17, 2022",0 - 20000,0,4.99,0,3,0,0,"Epyx, Inc.",Pixel Games UK,Action,2022-11-17,2022,11,0,20000,10000.0,True,False,3,,False,False,True
 1943280,Past Particles,"May 11, 2022",0 - 20000,0,3.99,0,16,1,0,"SWann_P,Sanghyeok Jo,Jisoo Kim,Sanghyeok Cho",studiowaterground,Indie,2022-05-11,2022,5,0,20000,10000.0,True,False,17,,False,False,True
 3582490,NEUROZA,"May 2, 2025",0 - 0,0,1.34,0,0,0,0,"Sons of Welder,FM Simple Games Studio","Sons of Welder,FM Simple Games Studio",Indie,2025-05-02,2025,5,0,0,0.0,False,False,0,,False,False,True
@@ -84342,7 +84342,7 @@ AppID,Name,Release date,Estimated owners,Peak CCU,Price,Metacritic score,Positiv
 2090160,Sissa's Path,"Aug 9, 2022",0 - 20000,0,1.99,0,18,2,0,Afil Games,Afil Games,Casual,2022-08-09,2022,8,0,20000,10000.0,True,False,20,0.9,False,False,True
 2246360,Orc killer,"Feb 21, 2023",0 - 20000,0,4.99,0,0,1,0,mangotea,mangotea,"Action,Adventure,Indie,RPG",2023-02-21,2023,2,0,20000,10000.0,True,False,1,,False,False,True
 2623570,Hidden World War II Top-Down 3D,"Oct 15, 2023",0 - 20000,0,199.99,0,1,1,0,Top-Down Games,Hede,"Action,Adventure,Casual,Indie,Racing,RPG,Sports,Strategy",2023-10-15,2023,10,0,20000,10000.0,True,False,2,,False,False,True
-1873270,ColdSun,"Feb 9, 2022",0 - 0,0,0.0,0,0,0,0,student games,,Adventure,2022-02-09,2022,2,0,0,0.0,False,True,0,,False,False,True
+1873270,ColdSun,"Feb 9, 2022",0 - 0,0,0.0,0,0,0,0,student games,N/A,Adventure,2022-02-09,2022,2,0,0,0.0,False,True,0,,False,False,True
 1950450,Loop Queen-Escape Dungeon 3,"Jan 8, 2024",0 - 20000,7,11.99,0,0,0,88,Hide Games,Hide Games,"Indie,RPG,Strategy",2024-01-08,2024,1,0,20000,10000.0,True,False,0,,False,False,True
 3351940,UNDERGROUND,"Dec 19, 2024",0 - 20000,0,1.99,0,10,5,0,UncleScrooge,UncleScrooge,"Adventure,Indie",2024-12-19,2024,12,0,20000,10000.0,True,False,15,,False,False,True
 601250,Micronomicon: Heroes,"Apr 5, 2019",0 - 20000,0,1.99,0,14,4,0,SVP,SVP,"Adventure,Indie,RPG",2019-04-05,2019,4,0,20000,10000.0,True,False,18,,False,False,True
@@ -85038,7 +85038,7 @@ AppID,Name,Release date,Estimated owners,Peak CCU,Price,Metacritic score,Positiv
 1281630,Anno 1404 - History Edition,"Jun 25, 2020",500000 - 1000000,260,4.49,0,2484,564,1127,Ubisoft Mainz,Ubisoft,"Simulation,Strategy",2020-06-25,2020,6,500000,1000000,750000.0,True,False,3048,0.8149606299212598,False,False,True
 729920,Dark Dimensions: City of Ash Collector's Edition,"Nov 10, 2017",0 - 20000,0,0.0,0,2,0,0,Daily Magic Productions,BFG Entertainment,"Adventure,Casual",2017-11-10,2017,11,0,20000,10000.0,True,True,2,,False,False,True
 1169110,Super Bout: Champion's Tour,"Sep 10, 2021",0 - 20000,0,1.99,0,13,0,0,"Strongkid, LLC","Strongkid, LLC","Action,Indie,Early Access",2021-09-10,2021,9,0,20000,10000.0,True,False,13,,False,False,True
-1657150,Going the Distance,"Oct 27, 2021",50000 - 100000,0,4.99,0,6,0,0,"Mahelyk,Jory,TheClassifiedX",,"Adventure,Indie",2021-10-27,2021,10,50000,100000,75000.0,True,False,6,,False,False,True
+1657150,Going the Distance,"Oct 27, 2021",50000 - 100000,0,4.99,0,6,0,0,"Mahelyk,Jory,TheClassifiedX",None,"Adventure,Indie",2021-10-27,2021,10,50000,100000,75000.0,True,False,6,,False,False,True
 2595160,Ride Hailing Simulator,"Oct 20, 2024",0 - 0,0,0.0,0,0,0,0,KUOKUO,KUOKUO,"Casual,Indie,Simulation,Free To Play",2024-10-20,2024,10,0,0,0.0,False,True,0,,False,False,True
 2404000,Benefitship,"Jul 12, 2024",0 - 20000,3,0.74,0,0,0,42,RFH Games,RFH Games,"Adventure,Casual,Indie,Simulation",2024-07-12,2024,7,0,20000,10000.0,True,False,0,,False,False,True
 1475260,A Murmur in the Trees,"Jun 16, 2021",0 - 20000,0,0.0,0,18,4,0,Ben Wesorick,Ben Wesorick,"Adventure,Indie,Free To Play",2021-06-16,2021,6,0,20000,10000.0,True,True,22,0.8181818181818182,False,False,True
@@ -87923,7 +87923,7 @@ AppID,Name,Release date,Estimated owners,Peak CCU,Price,Metacritic score,Positiv
 2959480,Beautiful Lands,"Jan 4, 2025",0 - 20000,0,3.99,0,0,0,0,Soomka Games,Soomka Games,"Action,Adventure,Indie,Strategy",2025-01-04,2025,1,0,20000,10000.0,True,False,0,,False,False,True
 1484610,YABAI MANTIS VR,"Dec 24, 2020",0 - 20000,0,0.99,0,3,2,0,TATSUMI ELECTRONICS,TATSUMI ELECTRONICS,"Action,Casual,Indie,Simulation,Early Access",2020-12-24,2020,12,0,20000,10000.0,True,False,5,,False,False,True
 1301480,Bishoujo Battle Mahjong Solitaire,"May 20, 2020",0 - 20000,0,1.04,0,27,14,0,Zoo Corporation,Zoo Corporation,Casual,2020-05-20,2020,5,0,20000,10000.0,True,False,41,0.6585365853658537,False,False,True
-1049360,Orbitron,"Jun 11, 2019",0 - 20000,0,0.0,0,13,5,0,Shawn Colbert,,"Action,Indie,Strategy",2019-06-11,2019,6,0,20000,10000.0,True,True,18,,False,False,True
+1049360,Orbitron,"Jun 11, 2019",0 - 20000,0,0.0,0,13,5,0,Shawn Colbert,None,"Action,Indie,Strategy",2019-06-11,2019,6,0,20000,10000.0,True,True,18,,False,False,True
 530160,Eve of Destruction - REDUX VIETNAM,"Sep 29, 2016",0 - 20000,0,9.99,0,41,27,0,Lotte|EoD,Agger Interactive,"Action,Adventure,Casual,Indie,Massively Multiplayer,Simulation,Strategy",2016-09-29,2016,9,0,20000,10000.0,True,False,68,0.6029411764705882,False,False,True
 2244450,Adventure mosaics. Autumn Journey,"May 8, 2023",0 - 20000,0,1.79,0,0,0,0,DigiMight,DigiMight,Casual,2023-05-08,2023,5,0,20000,10000.0,True,False,0,,False,False,True
 1190160,LIT: Bend the Light,"May 15, 2020",0 - 20000,0,6.99,0,284,19,63,Copperglass,Copperglass,"Casual,Indie",2020-05-15,2020,5,0,20000,10000.0,True,False,303,0.9372937293729373,False,False,True
@@ -91971,7 +91971,7 @@ AppID,Name,Release date,Estimated owners,Peak CCU,Price,Metacritic score,Positiv
 3100610,W.O.T.E - Waking On The Endtimes,"Aug 2, 2024",0 - 20000,0,1.99,0,4,1,0,Paulo H.,AlfaCore Studio,"Action,Adventure,Casual,Indie",2024-08-02,2024,8,0,20000,10000.0,True,False,5,,False,False,True
 1796910,Stealing a Monster Girl Harem,"Nov 8, 2021",0 - 20000,0,7.19,0,0,0,33,Miel,Cherry Kiss Games,Casual,2021-11-08,2021,11,0,20000,10000.0,True,False,0,,False,False,True
 448910,Axes and Acres,"Apr 7, 2016",20000 - 50000,1,4.99,0,117,29,121,BrainGoodGames,BrainGoodGames,"Indie,Strategy",2016-04-07,2016,4,20000,50000,35000.0,True,False,146,0.8013698630136986,False,False,True
-1932480,Neon Flash 2,"Apr 11, 2022",0 - 0,0,0.0,0,0,0,0,NineOhGames,,Casual,2022-04-11,2022,4,0,0,0.0,False,True,0,,False,False,True
+1932480,Neon Flash 2,"Apr 11, 2022",0 - 0,0,0.0,0,0,0,0,NineOhGames,NA,Casual,2022-04-11,2022,4,0,0,0.0,False,True,0,,False,False,True
 3296190,ONIBITO KIKI,"Nov 29, 2024",0 - 20000,0,18.99,0,0,1,0,Yawaraka Soft,"Ocean Creative Studio / WANANN, Inc.",Action,2024-11-29,2024,11,0,20000,10000.0,True,False,1,,False,False,True
 1237510,"Dr Livingstone, I Presume? Reversed Escape Room","May 20, 2021",0 - 20000,0,2.24,0,93,36,0,Vulpesoft,Untold Tales,"Adventure,Indie",2021-05-20,2021,5,0,20000,10000.0,True,False,129,0.7209302325581395,False,False,True
 938960,Soul-Ivy: C0,"Oct 11, 2018",0 - 20000,0,0.99,0,4,1,0,Xenofiction,Xenofiction,"Adventure,Indie,RPG",2018-10-11,2018,10,0,20000,10000.0,True,False,5,,False,False,True
@@ -92803,7 +92803,7 @@ AppID,Name,Release date,Estimated owners,Peak CCU,Price,Metacritic score,Positiv
 378630,Shadows on the Vatican - Act II: Wrath,"Oct 26, 2015",20000 - 50000,0,1.04,0,101,23,115,"Daring Touch,10th Art Studio","Adventure Productions,Daring Touch","Adventure,Indie",2015-10-26,2015,10,20000,50000,35000.0,True,False,124,0.8145161290322581,False,False,True
 3657040,Alepha Playtest,"Apr 11, 2025",0 - 0,0,0.0,0,0,0,0,,,,2025-04-11,2025,4,0,0,0.0,False,True,0,,True,False,False
 1673780,New Meaning,"Aug 16, 2021",0 - 0,0,0.0,0,0,0,0,Brave Lobster Studios,Brave Lobster Studios,Free To Play,2021-08-16,2021,8,0,0,0.0,False,True,0,,False,False,True
-3087900,Heritage - A Dragon's Tale,"Nov 1, 2024",0 - 20000,0,5.59,0,21,0,0,CGWorks_HeritageDev,,"Action,Adventure,Indie,RPG",2024-11-01,2024,11,0,20000,10000.0,True,False,21,1.0,False,False,True
+3087900,Heritage - A Dragon's Tale,"Nov 1, 2024",0 - 20000,0,5.59,0,21,0,0,CGWorks_HeritageDev,N/A,"Action,Adventure,Indie,RPG",2024-11-01,2024,11,0,20000,10000.0,True,False,21,1.0,False,False,True
 951830,The Last Sovereign,"Oct 24, 2025",0 - 20000,34,0.0,0,0,0,2427,Sierra Lee,Sierra Lee,"Adventure,Indie,RPG,Strategy",2025-10-24,2025,10,0,20000,10000.0,True,True,0,,False,False,True
 816190,Draw It!,"Apr 28, 2018",0 - 20000,0,0.55,0,75,15,0,Antizero company,Antizero company,"Casual,Indie",2018-04-28,2018,4,0,20000,10000.0,True,False,90,0.8333333333333334,False,False,True
 3278330,Forever Time,"May 5, 2025",0 - 20000,0,6.29,0,4,0,0,Forever Time,Forever Time,"Adventure,Casual,Indie",2025-05-05,2025,5,0,20000,10000.0,True,False,4,,False,False,True
@@ -94024,7 +94024,7 @@ AppID,Name,Release date,Estimated owners,Peak CCU,Price,Metacritic score,Positiv
 3863720,Velocity One,"Jul 30, 2025",0 - 0,0,3.24,0,0,0,0,Red Mountain Game Design,Red Mountain Game Design,"Action,Racing,Simulation",2025-07-30,2025,7,0,0,0.0,False,False,0,,False,False,True
 2395890,Mummy Pinball,"Oct 26, 2023",20000 - 50000,0,1.49,0,1,0,0,Super PowerUp Games,Super PowerUp Games,Simulation,2023-10-26,2023,10,20000,50000,35000.0,True,False,1,,False,False,True
 2304540,Don't Flee,"Apr 26, 2024",0 - 20000,0,4.99,0,12,4,0,VYRE Studios,VYRE Studios,"Action,Adventure,Indie",2024-04-26,2024,4,0,20000,10000.0,True,False,16,,False,False,True
-408120,Cibele,"Nov 2, 2015",50000 - 100000,0,8.99,71,644,628,39,Star Maid Games,,Indie,2015-11-02,2015,11,50000,100000,75000.0,True,False,1272,0.5062893081761006,False,False,True
+408120,Cibele,"Nov 2, 2015",50000 - 100000,0,8.99,71,644,628,39,Star Maid Games,N/A,Indie,2015-11-02,2015,11,50000,100000,75000.0,True,False,1272,0.5062893081761006,False,False,True
 354620,Miner Warfare,"Jun 11, 2015",20000 - 50000,0,0.59,0,135,28,111,Heartbit Interactive,Heartbit Interactive,"Action,Casual,Indie",2015-06-11,2015,6,20000,50000,35000.0,True,False,163,0.8282208588957055,False,False,True
 1726020,"Never End, Neverland!","Mar 21, 2022",0 - 0,0,0.0,0,0,0,0,Tekkou Studios,Tekkou Studios,"Adventure,Indie,RPG",2022-03-21,2022,3,0,0,0.0,False,True,0,,False,False,True
 1432760,A Comfortable Burden,"Jan 21, 2021",0 - 20000,0,2.99,0,24,4,0,OtterWays,OtterWays,Indie,2021-01-21,2021,1,0,20000,10000.0,True,False,28,0.8571428571428571,False,False,True
@@ -95157,7 +95157,7 @@ AppID,Name,Release date,Estimated owners,Peak CCU,Price,Metacritic score,Positiv
 2079230,Resonance,"Sep 28, 2022",0 - 0,0,0.0,0,0,0,0,MI Matrikel 16,"Hochschule Mittweida,Games-Studieren","Adventure,Free To Play,Indie",2022-09-28,2022,9,0,0,0.0,False,True,0,,False,False,True
 2494720,Little Man Has a Day,"Aug 16, 2023",0 - 20000,0,0.0,0,332,10,0,Mosman,Mosman,"Casual,Free To Play,Indie",2023-08-16,2023,8,0,20000,10000.0,True,True,342,0.9707602339181286,False,False,True
 3193640,HOTEL WAZUMA,"Sep 30, 2024",0 - 20000,0,6.99,0,10,1,0,루(Roux),루(Roux),"Adventure,Indie,Simulation",2024-09-30,2024,9,0,20000,10000.0,True,False,11,,False,False,True
-1106730,Paradox Escape Route,"Oct 23, 2019",0 - 20000,0,0.99,0,2,0,0,DKC Game Studio,,"Adventure,RPG",2019-10-23,2019,10,0,20000,10000.0,True,False,2,,False,False,True
+1106730,Paradox Escape Route,"Oct 23, 2019",0 - 20000,0,0.99,0,2,0,0,DKC Game Studio,N/A,"Adventure,RPG",2019-10-23,2019,10,0,20000,10000.0,True,False,2,,False,False,True
 1774060,Gematombe,"Apr 28, 2023",0 - 20000,0,4.49,0,3,2,0,Route 5 Games,Ratalaika Games S.L.,"Casual,Indie,Strategy",2023-04-28,2023,4,0,20000,10000.0,True,False,5,,False,False,True
 2320220,Royal Romances: Forbidden Magic Collector's Edition,"Mar 20, 2023",0 - 20000,0,7.99,0,2,3,0,Do Games Limited,Do Games Limited,"Adventure,Casual",2023-03-20,2023,3,0,20000,10000.0,True,False,5,,False,False,True
 1645950,Cat Dungeon Escape,"Jun 21, 2021",0 - 20000,0,1.39,0,10,1,0,Criando Games,Criando Games,"Casual,Indie,Strategy",2021-06-21,2021,6,0,20000,10000.0,True,False,11,,False,False,True
@@ -96361,7 +96361,7 @@ AppID,Name,Release date,Estimated owners,Peak CCU,Price,Metacritic score,Positiv
 130,Half-Life: Blue Shift,"Jun 1, 2001",1000000 - 2000000,35,1.24,71,17384,1410,1655,Gearbox Software,Valve,Action,2001-06-01,2001,6,1000000,2000000,1500000.0,True,False,18794,0.9249760561881452,False,False,False
 2287980,Country Bumpkin Yutaka,"May 19, 2023",20000 - 50000,2,10.49,0,141,40,305,Ota Guchi Field,Kagura Games,"Indie,RPG",2023-05-19,2023,5,20000,50000,35000.0,True,False,181,0.7790055248618785,False,False,True
 3390060,Dino Dash,"Jan 1, 2025",0 - 20000,0,199.99,0,3,0,0,Rawi Studio,Rawi Studio,"Action,Adventure",2025-01-01,2025,1,0,20000,10000.0,True,False,3,,False,False,True
-875710,BRANE™: Prototype,"Jul 1, 2018",0 - 20000,0,0.0,0,11,5,0,John Wanot,,"Casual,Indie",2018-07-01,2018,7,0,20000,10000.0,True,True,16,,False,False,True
+875710,BRANE™: Prototype,"Jul 1, 2018",0 - 20000,0,0.0,0,11,5,0,John Wanot,None,"Casual,Indie",2018-07-01,2018,7,0,20000,10000.0,True,True,16,,False,False,True
 1156770,West-Ward,"Aug 10, 2020",0 - 20000,0,3.99,0,1,0,0,Alex Romauld,Alex Romauld,"Casual,Indie,Strategy",2020-08-10,2020,8,0,20000,10000.0,True,False,1,,False,False,True
 323380,The Magic Circle,"Jul 9, 2015",100000 - 200000,0,9.99,79,1364,112,241,Question,Question,"Action,Adventure,Indie,Simulation,Strategy",2015-07-09,2015,7,100000,200000,150000.0,True,False,1476,0.924119241192412,False,False,True
 1358710,Battle Cry of Freedom,"Mar 1, 2022",50000 - 100000,4,1.2,0,1765,666,170,Flying Squirrel Entertainment,Flying Squirrel Entertainment,"Action,Indie,Massively Multiplayer,RPG,Simulation,Strategy",2022-03-01,2022,3,50000,100000,75000.0,True,False,2431,0.7260386672151378,False,False,True
@@ -96669,7 +96669,7 @@ AppID,Name,Release date,Estimated owners,Peak CCU,Price,Metacritic score,Positiv
 2406030,Cross Impact,"Dec 29, 2023",0 - 20000,0,0.0,0,78,56,0,Team Impact,Larsonsoft,"Action,Indie,Free To Play,Early Access",2023-12-29,2023,12,0,20000,10000.0,True,True,134,0.582089552238806,False,False,True
 2737160,Za češtiny ve hrách!,"Jan 16, 2024",0 - 20000,0,0.0,0,5,1,0,Pařanský ráj,Pařanský ráj,"Action,Casual,Indie",2024-01-16,2024,1,0,20000,10000.0,True,True,6,,False,False,True
 1255170,Captain Pegleg,"Dec 27, 2020",0 - 20000,0,1.99,0,6,1,0,xeam,xeam,"Action,Adventure,Indie",2020-12-27,2020,12,0,20000,10000.0,True,False,7,,False,False,True
-2567670,A Lively Haunt,"Sep 7, 2023",0 - 20000,0,1.99,0,4,0,0,Kevin McConnell,,"Adventure,Indie",2023-09-07,2023,9,0,20000,10000.0,True,False,4,,False,False,True
+2567670,A Lively Haunt,"Sep 7, 2023",0 - 20000,0,1.99,0,4,0,0,Kevin McConnell,N/A,"Adventure,Indie",2023-09-07,2023,9,0,20000,10000.0,True,False,4,,False,False,True
 2903660,Machorium -Muscle Aquarium Simulator-,"May 28, 2024",0 - 20000,13,4.79,0,55,6,0,NEOLAVI,indiegamesjapan,"Casual,Indie,Simulation",2024-05-28,2024,5,0,20000,10000.0,True,False,61,0.9016393442622951,False,False,True
 1421380,Air Fleet,"May 6, 2025",0 - 20000,0,1.49,0,1,3,0,River Way Studios,River Way Studios,"Casual,Indie,Simulation,Strategy",2025-05-06,2025,5,0,20000,10000.0,True,False,4,,False,False,True
 1978900,Defying Fate,"Jun 22, 2022",20000 - 50000,0,1.99,0,1,0,0,Justin Proulx,Justin Proulx,"Action,Indie,Simulation,Early Access",2022-06-22,2022,6,20000,50000,35000.0,True,False,1,,False,False,True
@@ -97486,7 +97486,7 @@ AppID,Name,Release date,Estimated owners,Peak CCU,Price,Metacritic score,Positiv
 3359990,Skullhunter A Worm's Tale,"Dec 16, 2024",20000 - 50000,0,0.79,0,6,0,0,Oliver Arett,Geckopaw Games,"Action,Adventure,Indie",2024-12-16,2024,12,20000,50000,35000.0,True,False,6,,False,False,True
 940630,Hexen Hegemony,"Nov 11, 2018",0 - 20000,0,0.0,0,9,8,0,Simurg Games,Simurg Games,"Action,Indie,Strategy,Early Access",2018-11-11,2018,11,0,20000,10000.0,True,True,17,,False,False,True
 2545370,Planet of War: The Legend of Fu Playtest,"Oct 15, 2023",0 - 0,0,0.0,0,0,0,0,,,,2023-10-15,2023,10,0,0,0.0,False,True,0,,True,False,False
-2788070,Passing Into Fantasy,"Feb 5, 2024",0 - 20000,1,0.0,0,8,0,0,Project Stunseed,,"Action,Indie,Free To Play",2024-02-05,2024,2,0,20000,10000.0,True,True,8,,False,False,True
+2788070,Passing Into Fantasy,"Feb 5, 2024",0 - 20000,1,0.0,0,8,0,0,Project Stunseed,N/A,"Action,Indie,Free To Play",2024-02-05,2024,2,0,20000,10000.0,True,True,8,,False,False,True
 273740,Extreme Roads USA,"Jun 6, 2014",0 - 20000,0,2.49,0,8,62,0,United Independent Entertainment,United Independent Entertainment,Simulation,2014-06-06,2014,6,0,20000,10000.0,True,False,70,0.11428571428571428,False,False,True
 1277400,Monster Hunter Stories 2: Wings of Ruin,"Jul 8, 2021",2000000 - 5000000,118,14.79,82,13186,2801,2308,"CAPCOM Co., Ltd.","CAPCOM Co., Ltd.","Adventure,RPG",2021-07-08,2021,7,2000000,5000000,3500000.0,True,False,15987,0.8247951460561707,False,False,True
 3952930,仙旅异闻录,"Nov 6, 2025",0 - 20000,0,3.39,0,0,0,0,lazykitten,lazykitten,"Indie,RPG,Strategy",2025-11-06,2025,11,0,20000,10000.0,True,False,0,,False,False,True
@@ -98325,7 +98325,7 @@ AppID,Name,Release date,Estimated owners,Peak CCU,Price,Metacritic score,Positiv
 3694530,Relic Digger,"Jun 3, 2025",0 - 20000,0,1.59,0,0,0,0,Guaru,ADW Games,"Adventure,Casual,Indie",2025-06-03,2025,6,0,20000,10000.0,True,False,0,,False,False,True
 2113590,Defenders of Tetsoidea: Chrono Chonus,"Dec 6, 2022",0 - 20000,0,0.79,0,0,0,0,Brewsterland Studios,Brewsterland Studios,RPG,2022-12-06,2022,12,0,20000,10000.0,True,False,0,,False,False,True
 1849310,天天地下城,"Jan 12, 2022",20000 - 50000,0,4.99,0,104,3,0,BIFROST CLOUD PTE. LTD.,BIFROST CLOUD PTE. LTD.,"Action,Adventure,Indie,RPG",2022-01-12,2022,1,20000,50000,35000.0,True,False,107,0.9719626168224299,False,False,True
-1447830,battleMETAL,"Dec 23, 2020",0 - 20000,1,9.99,0,15,6,0,battleMETALDevs,,"Action,Indie,Simulation",2020-12-23,2020,12,0,20000,10000.0,True,False,21,0.7142857142857143,False,False,True
+1447830,battleMETAL,"Dec 23, 2020",0 - 20000,1,9.99,0,15,6,0,battleMETALDevs,None,"Action,Indie,Simulation",2020-12-23,2020,12,0,20000,10000.0,True,False,21,0.7142857142857143,False,False,True
 359390,Amnesia™: Memories,"Aug 25, 2015",100000 - 200000,15,6.49,0,3446,301,772,"Idea Factory,Design Factory",Idea Factory International,Adventure,2015-08-25,2015,8,100000,200000,150000.0,True,False,3747,0.9196690685882039,False,False,True
 2778280,DeskPet,"Feb 17, 2024",0 - 20000,0,3.99,0,0,1,0,BlueSky,BlueSky,"Casual,Indie,RPG,Simulation",2024-02-17,2024,2,0,20000,10000.0,True,False,1,,False,False,True
 970810,Julie's Sweets,"Nov 23, 2018",0 - 20000,0,2.49,0,9,1,0,ZeroBit Games,Ocean Media LLC,Casual,2018-11-23,2018,11,0,20000,10000.0,True,False,10,,False,False,True
@@ -101373,7 +101373,7 @@ AppID,Name,Release date,Estimated owners,Peak CCU,Price,Metacritic score,Positiv
 2206820,Tokyo Pinball,"Jun 7, 2023",0 - 20000,0,2.39,0,18,4,0,Rikiya Minami,Rikiya Minami,"Action,Casual,Indie,Simulation",2023-06-07,2023,6,0,20000,10000.0,True,False,22,0.8181818181818182,False,False,True
 674170,DriftForce,"Apr 16, 2019",0 - 20000,0,0.99,0,45,20,0,Greyish Games,Greyish Games,"Action,Casual,Indie,Racing,Sports",2019-04-16,2019,4,0,20000,10000.0,True,False,65,0.6923076923076923,False,False,True
 1640760,WORDLAND 2,"Jun 3, 2021",0 - 20000,0,0.59,0,21,1,0,Robotizar Games,Robotizar Games,Casual,2021-06-03,2021,6,0,20000,10000.0,True,False,22,0.9545454545454546,False,False,True
-1175070,Survived,"Oct 5, 2020",0 - 20000,0,4.99,0,1,0,0,,,"Action,Adventure,Indie,Strategy",2020-10-05,2020,10,0,20000,10000.0,True,False,1,,False,False,True
+1175070,Survived,"Oct 5, 2020",0 - 20000,0,4.99,0,1,0,0,NA,NA,"Action,Adventure,Indie,Strategy",2020-10-05,2020,10,0,20000,10000.0,True,False,1,,False,False,True
 1235130,Roboshark Rampage,"Mar 13, 2020",0 - 20000,0,0.99,0,5,1,0,Bolder Games,Bolder Games,"Action,Casual,Indie",2020-03-13,2020,3,0,20000,10000.0,True,False,6,,False,False,True
 2828930,Four Second Forever,"Jun 13, 2024",0 - 20000,0,5.99,0,8,1,0,Wonderful Elephant,Wonderful Elephant,"Action,Indie,Game Development",2024-06-13,2024,6,0,20000,10000.0,True,False,9,,False,False,True
 2158050,Space Cheetah Hyper Runner,"Oct 31, 2022",50000 - 100000,0,9.99,0,7,0,0,Matthew Milne,Matthew Milne,Racing,2022-10-31,2022,10,50000,100000,75000.0,True,False,7,,False,False,True
@@ -101703,7 +101703,7 @@ AppID,Name,Release date,Estimated owners,Peak CCU,Price,Metacritic score,Positiv
 4125170,The Adventures of Catrick Swayze,"Nov 22, 2025",0 - 20000,0,4.99,0,0,0,0,KDHD Studios,KDHD Studios,"Adventure,Casual,Indie,RPG",2025-11-22,2025,11,0,20000,10000.0,True,False,0,,False,False,True
 2512930,Guardians of the Sanctree,"Oct 3, 2024",20000 - 50000,2,9.99,0,231,69,1666,HuCang Studio,"HuCang Studio,SilkeyGames","Action,Adventure,Indie,Simulation,Strategy",2024-10-03,2024,10,20000,50000,35000.0,True,False,300,0.77,False,False,True
 3158380,Please Subscribe! Magical Revantia Channel: The Magical Girl Powered by Viewers,"Feb 21, 2025",0 - 20000,2,15.19,0,0,0,0,shikapon,"HENTAI Plan,OTAKU Plan","Adventure,Indie,RPG",2025-02-21,2025,2,0,20000,10000.0,True,False,0,,False,False,True
-1074250,Kunoichi,"Jun 5, 2019",0 - 20000,0,3.99,0,0,1,0,DMGamesmith,,"Action,Adventure,Casual,Indie",2019-06-05,2019,6,0,20000,10000.0,True,False,1,,False,False,True
+1074250,Kunoichi,"Jun 5, 2019",0 - 20000,0,3.99,0,0,1,0,DMGamesmith,None,"Action,Adventure,Casual,Indie",2019-06-05,2019,6,0,20000,10000.0,True,False,1,,False,False,True
 2027510,Monster Crawl,"May 6, 2024",0 - 20000,0,3.99,0,15,0,0,Purple Button,Purple Button,"Action,Indie,RPG",2024-05-06,2024,5,0,20000,10000.0,True,False,15,,False,False,True
 316810,Shadowcrypt,"Sep 15, 2014",20000 - 50000,0,4.99,0,64,47,4,One-bit Punch,One-bit Punch,"Action,Indie",2014-09-15,2014,9,20000,50000,35000.0,True,False,111,0.5765765765765766,False,False,True
 4021690,Dot Clicker Playtest,"Sep 18, 2025",0 - 0,0,0.0,0,0,0,0,,,,2025-09-18,2025,9,0,0,0.0,False,True,0,,True,False,False
@@ -103255,7 +103255,7 @@ AppID,Name,Release date,Estimated owners,Peak CCU,Price,Metacritic score,Positiv
 965760,Super Darts VR,"Nov 14, 2018",0 - 20000,0,7.99,0,1,2,0,"Octamon Co., Ltd.","Octamon Co., Ltd.","Casual,Indie,Sports,Early Access",2018-11-14,2018,11,0,20000,10000.0,True,False,3,,False,False,True
 2541360,Tales From The Arcade: Starship Murder,"Sep 11, 2023",20000 - 50000,0,2.0,0,27,2,0,My Next Games,My Next Games,"Adventure,Indie,Simulation",2023-09-11,2023,9,20000,50000,35000.0,True,False,29,0.9310344827586207,False,False,True
 1778060,Roll For Initiative,"Apr 13, 2023",0 - 0,0,0.0,0,0,0,0,"Dylan - Lead Designer,Michael Vancore- Design Lead,Elyssa Burgess – Art Lead,Jake Wade – Designer,John - Designer,Wenhao - Concept Artist,Qing - Modeler,Tristen - Developer,Francis - Developer,Kyle -Developer,Zachary - Developer,TJ- Developer,Jeremy - Developer,Kenneth - Artist,Tiffany - QA Testing,Jason Lance - QA,Raj - Developer","Nerdzgarage,Zygobot Studios","Adventure,Strategy",2023-04-13,2023,4,0,0,0.0,False,True,0,,False,False,True
-1316200,House Sitter,"May 27, 2020",0 - 20000,1,0.99,0,78,4,0,Eric Steinberg,,"Adventure,Casual,Indie,Simulation",2020-05-27,2020,5,0,20000,10000.0,True,False,82,0.9512195121951219,False,False,True
+1316200,House Sitter,"May 27, 2020",0 - 20000,1,0.99,0,78,4,0,Eric Steinberg,N/A,"Adventure,Casual,Indie,Simulation",2020-05-27,2020,5,0,20000,10000.0,True,False,82,0.9512195121951219,False,False,True
 16600,Trials 2: Second Edition,"May 28, 2008",50000 - 100000,0,9.99,0,225,39,364,Redlynx,,"Indie,Racing,Sports",2008-05-28,2008,5,50000,100000,75000.0,True,False,264,0.8522727272727273,False,False,False
 725660,Thundering Skies,"Dec 2, 2017",0 - 20000,0,0.49,0,16,6,0,Flat Voxel,Flat Voxel,"Action,Indie",2017-12-02,2017,12,0,20000,10000.0,True,False,22,0.7272727272727273,False,False,True
 3067040,Goldy Pig Adventure,"Jul 16, 2024",0 - 20000,0,54.99,0,0,1,0,DarkEnergyStudio,DarkEnergyStudio,Indie,2024-07-16,2024,7,0,20000,10000.0,True,False,1,,False,False,True
@@ -108730,7 +108730,7 @@ AppID,Name,Release date,Estimated owners,Peak CCU,Price,Metacritic score,Positiv
 3800230,Blood Bear,"Sep 5, 2025",0 - 20000,0,4.89,0,0,0,0,Rabid Rodent Games,Rabid Rodent Games,"Action,Adventure,Indie",2025-09-05,2025,9,0,20000,10000.0,True,False,0,,False,False,True
 1634940,The Altered Lands,"May 28, 2021",0 - 20000,0,0.0,0,30,19,0,VoidCompiler,VoidCompiler,"Action,Adventure,Indie,RPG,Early Access",2021-05-28,2021,5,0,20000,10000.0,True,True,49,0.6122448979591837,False,False,True
 2726050,Unmasked: An Inner Journey,"Oct 31, 2024",0 - 20000,0,5.99,0,18,0,0,1stone Games,1stone Games,"Adventure,Indie",2024-10-31,2024,10,0,20000,10000.0,True,False,18,,False,False,True
-1380820,Helixian,"Sep 30, 2020",20000 - 50000,0,1.99,0,5,0,0,Renissance Software,,Indie,2020-09-30,2020,9,20000,50000,35000.0,True,False,5,,False,False,True
+1380820,Helixian,"Sep 30, 2020",20000 - 50000,0,1.99,0,5,0,0,Renissance Software,N/A,Indie,2020-09-30,2020,9,20000,50000,35000.0,True,False,5,,False,False,True
 310470,Grand Ages: Medieval,"Sep 25, 2015",100000 - 200000,13,6.99,63,932,1021,659,Gaming Minds Studios,Kalypso Media Digital,"Simulation,Strategy",2015-09-25,2015,9,100000,200000,150000.0,True,False,1953,0.47721454173067074,False,False,True
 1202400,Spermula 1,"Dec 4, 2020",0 - 20000,0,2.99,0,11,0,0,vv_dev_fv,vv_dev_fv,"Action,Indie,Racing",2020-12-04,2020,12,0,20000,10000.0,True,False,11,,False,False,True
 1181390,ID-EGO,"Nov 24, 2019",0 - 20000,0,7.99,0,13,2,0,rosmic games,rosmic games,"Action,Indie",2019-11-24,2019,11,0,20000,10000.0,True,False,15,,False,False,True
@@ -109094,7 +109094,7 @@ AppID,Name,Release date,Estimated owners,Peak CCU,Price,Metacritic score,Positiv
 2439640,Old Boy,"Jun 4, 2023",0 - 20000,0,0.59,0,13,3,0,Fluid Control Games,Fluid Control Games,"Action,Adventure,Casual,Indie",2023-06-04,2023,6,0,20000,10000.0,True,False,16,,False,False,True
 2779830,E-Startup 2 : Business Tycoon Playtest,"Jan 13, 2024",0 - 0,0,0.0,0,0,0,0,,,,2024-01-13,2024,1,0,0,0.0,False,True,0,,True,False,False
 449760,Tenrow,"Apr 8, 2016",100000 - 200000,0,2.99,0,137,32,204,Cleverweek,Cleverweek,"Casual,Indie",2016-04-08,2016,4,100000,200000,150000.0,True,False,169,0.8106508875739645,False,False,True
-2864340,Shade Hunters,"Mar 27, 2024",0 - 20000,0,4.99,0,3,0,0,Little Raucous Games LLC,,RPG,2024-03-27,2024,3,0,20000,10000.0,True,False,3,,False,False,True
+2864340,Shade Hunters,"Mar 27, 2024",0 - 20000,0,4.99,0,3,0,0,Little Raucous Games LLC,n/a,RPG,2024-03-27,2024,3,0,20000,10000.0,True,False,3,,False,False,True
 1914390,Déjà Drift,"Aug 15, 2022",20000 - 50000,0,2.49,0,16,0,0,BAR Interactive,BAR Interactive,"Casual,Indie,Racing,Sports,Early Access",2022-08-15,2022,8,20000,50000,35000.0,True,False,16,,False,False,True
 1870700,The Edge of Allegoria,"Dec 4, 2024",0 - 20000,6,9.99,0,150,13,1004,Button Factory Games,CobraTekku Games,"Indie,RPG",2024-12-04,2024,12,0,20000,10000.0,True,False,163,0.9202453987730062,False,False,True
 3056720,Weeping Amber Prologue,"Aug 1, 2024",0 - 0,0,0.0,0,0,0,0,Splintercat Studio,Splintercat Studio,"Adventure,Free To Play",2024-08-01,2024,8,0,0,0.0,False,True,0,,False,False,True
@@ -111276,7 +111276,7 @@ AppID,Name,Release date,Estimated owners,Peak CCU,Price,Metacritic score,Positiv
 3051910,Sudoku Topology,"Nov 13, 2024",0 - 20000,2,6.99,0,11,0,0,Smart AI Games,Smart AI Games,Casual,2024-11-13,2024,11,0,20000,10000.0,True,False,11,,False,False,True
 865200,"DiveReal (inactive, stopped)","Jun 18, 2018",0 - 20000,0,0.0,0,11,7,0,exaQuark,exaQuark,"Casual,Massively Multiplayer,Early Access",2018-06-18,2018,6,0,20000,10000.0,True,True,18,,False,False,True
 545720,Nother: an indie souls-like,"Dec 13, 2016",0 - 20000,0,0.99,0,12,4,0,Team Ryzal,Team Ryzal,"Action,Adventure,Indie,RPG",2016-12-13,2016,12,0,20000,10000.0,True,False,16,,False,False,True
-1102890,Square Norm,"Nov 7, 2019",0 - 20000,0,0.99,0,1,2,0,Saleem Muhammad,,"Action,Indie",2019-11-07,2019,11,0,20000,10000.0,True,False,3,,False,False,True
+1102890,Square Norm,"Nov 7, 2019",0 - 20000,0,0.99,0,1,2,0,Saleem Muhammad,None,"Action,Indie",2019-11-07,2019,11,0,20000,10000.0,True,False,3,,False,False,True
 2791570,KUNKUNKUN,"Feb 22, 2024",0 - 20000,0,0.99,0,22,5,0,AURORA STUDIO,AURORA STUDIO,"Action,Adventure,Indie,RPG,Simulation",2024-02-22,2024,2,0,20000,10000.0,True,False,27,0.8148148148148148,False,False,True
 1626640,Gamer Girls [18+]: eSports SEX,"Aug 5, 2021",0 - 20000,1,0.87,0,0,0,117,Pirates Of The Digital Sea,Pirates Of The Digital Sea,"Action,Casual,RPG,Simulation,Sports",2021-08-05,2021,8,0,20000,10000.0,True,False,0,,False,False,True
 682230,Sidewords,"Sep 7, 2017",0 - 20000,0,2.49,0,33,1,0,Milkbag Games,Milkbag Games,"Casual,Indie",2017-09-07,2017,9,0,20000,10000.0,True,False,34,0.9705882352941176,False,False,True
@@ -112585,7 +112585,7 @@ AppID,Name,Release date,Estimated owners,Peak CCU,Price,Metacritic score,Positiv
 3788900,Egglets - The Long 10 Days,"Oct 24, 2025",0 - 20000,0,6.29,0,0,0,0,wieLuft Studio,"Halbekarrotte Game Studio,Raumkapsel","Casual,Indie,RPG,Simulation,Strategy",2025-10-24,2025,10,0,20000,10000.0,True,False,0,,False,False,True
 2700290,The Last Catalyst Playtest,"Nov 21, 2023",0 - 0,0,0.0,0,0,0,0,,,,2023-11-21,2023,11,0,0,0.0,False,True,0,,True,False,False
 3955800,321Rocket,"Sep 17, 2025",0 - 0,0,1.6,0,0,0,0,Tackle Boy,Tackle Boy,Action,2025-09-17,2025,9,0,0,0.0,False,False,0,,False,False,True
-1361630,Grandpurrents,"Aug 10, 2020",0 - 20000,0,5.99,0,0,0,0,Mace on a Chain Games,,"Action,Indie",2020-08-10,2020,8,0,20000,10000.0,True,False,0,,False,False,True
+1361630,Grandpurrents,"Aug 10, 2020",0 - 20000,0,5.99,0,0,0,0,Mace on a Chain Games,N/A,"Action,Indie",2020-08-10,2020,8,0,20000,10000.0,True,False,0,,False,False,True
 2312400,Money Maker,"Apr 5, 2023",0 - 20000,0,3.99,0,1,3,0,Rocco Gough,Rocco Gough,Indie,2023-04-05,2023,4,0,20000,10000.0,True,False,4,,False,False,True
 662240,Epitasis,"May 1, 2019",20000 - 50000,0,5.99,0,115,42,264,Epitasis Games,Epitasis Games,"Action,Adventure,Indie",2019-05-01,2019,5,20000,50000,35000.0,True,False,157,0.732484076433121,False,False,True
 837500,Leder Panzer,"Aug 17, 2018",0 - 20000,0,3.99,0,3,0,0,Mind-altering Games,Mind-altering Games,"Action,Indie,Early Access",2018-08-17,2018,8,0,20000,10000.0,True,False,3,,False,False,True
@@ -112932,7 +112932,7 @@ AppID,Name,Release date,Estimated owners,Peak CCU,Price,Metacritic score,Positiv
 3148860,Dalafri,"Mar 19, 2025",200000 - 500000,0,3.99,0,3,0,0,Y.Kageyama,Y.Kageyama,"Action,Casual,Indie",2025-03-19,2025,3,200000,500000,350000.0,True,False,3,,False,False,True
 994750,景行 | Encourage,"Dec 19, 2018",0 - 20000,0,1.99,0,6,14,0,时光咖啡机,时光咖啡机,"Casual,Indie",2018-12-19,2018,12,0,20000,10000.0,True,False,20,0.3,False,False,True
 2371460,Blue Epic,"May 30, 2023",0 - 20000,0,14.99,0,8,6,0,Whitewater Pacific,Whitewater Pacific,"Adventure,Indie,Massively Multiplayer,RPG,Early Access",2023-05-30,2023,5,0,20000,10000.0,True,False,14,,False,False,True
-1825760,ENDURA,"Aug 19, 2024",20000 - 50000,0,4.99,0,3,1,0,IFIO STUDIO,,"Action,Adventure,Indie,RPG,Early Access",2024-08-19,2024,8,20000,50000,35000.0,True,False,4,,False,False,True
+1825760,ENDURA,"Aug 19, 2024",20000 - 50000,0,4.99,0,3,1,0,IFIO STUDIO,N/A,"Action,Adventure,Indie,RPG,Early Access",2024-08-19,2024,8,20000,50000,35000.0,True,False,4,,False,False,True
 2127800,Bass Blasters,"Sep 7, 2022",0 - 20000,0,4.99,0,0,0,0,Phippe,Phippe,Action,2022-09-07,2022,9,0,20000,10000.0,True,False,0,,False,False,True
 1714730,Every day is more incredible than the previous,"Oct 23, 2021",0 - 20000,0,7.99,0,0,0,0,Draumara,Witch thick tits,"Adventure,Casual,Indie",2021-10-23,2021,10,0,20000,10000.0,True,False,0,,False,False,True
 3134730,The Doors,"Oct 24, 2024",0 - 0,0,0.0,0,0,0,0,Slay Buherman,Slay Buherman,"Casual,Free To Play",2024-10-24,2024,10,0,0,0.0,False,True,0,,False,False,True
@@ -114394,7 +114394,7 @@ AppID,Name,Release date,Estimated owners,Peak CCU,Price,Metacritic score,Positiv
 1832250,Christmas Stories: Yulemen Collector's Edition,"Dec 1, 2021",0 - 20000,0,6.99,0,10,2,0,Elephant Games,BFG Entertainment,"Adventure,Casual",2021-12-01,2021,12,0,20000,10000.0,True,False,12,,False,False,True
 1311250,Don't Be Afraid - The First Toy,"Jul 2, 2020",100000 - 200000,1,0.0,0,771,81,0,Broken Arrow Games,Eneida Games,"Adventure,Free To Play",2020-07-02,2020,7,100000,200000,150000.0,True,True,852,0.9049295774647887,False,False,True
 2530570,Idle Stellar,"Sep 27, 2024",0 - 20000,7,2.49,0,28,15,0,Noody Games,Noody Games,"Adventure,Casual,Indie,RPG",2024-09-27,2024,9,0,20000,10000.0,True,False,43,0.6511627906976745,False,False,True
-1995340,Zoo Chess,"Sep 7, 2022",20000 - 50000,0,7.99,0,1,0,0,"Anderson Magalhães,João Murackami",,Strategy,2022-09-07,2022,9,20000,50000,35000.0,True,False,1,,False,False,True
+1995340,Zoo Chess,"Sep 7, 2022",20000 - 50000,0,7.99,0,1,0,0,"Anderson Magalhães,João Murackami",None,Strategy,2022-09-07,2022,9,20000,50000,35000.0,True,False,1,,False,False,True
 2825650,Earth Defenders,"Feb 28, 2024",0 - 20000,0,2.99,0,0,0,0,Frister,Frister,"Action,Casual,Indie,Strategy,Early Access",2024-02-28,2024,2,0,20000,10000.0,True,False,0,,False,False,True
 3227700,Futanari Sex Adventures - Episode 4,"Sep 20, 2024",0 - 20000,0,1.24,0,0,0,0,EroticGamesClub,EroticGamesClub,"Adventure,Casual,Indie",2024-09-20,2024,9,0,20000,10000.0,True,False,0,,False,False,True
 2279740,Dungeon Survive,"Feb 1, 2023",0 - 20000,0,3.99,0,0,0,0,Davy Chang,Davy Chang,"Action,Adventure,Casual,Strategy,Early Access",2023-02-01,2023,2,0,20000,10000.0,True,False,0,,False,False,True
@@ -116290,7 +116290,7 @@ AppID,Name,Release date,Estimated owners,Peak CCU,Price,Metacritic score,Positiv
 2500510,Perfect Tides: Station to Station Playtest,"Sep 1, 2025",0 - 0,0,0.0,0,0,0,0,,,,2025-09-01,2025,9,0,0,0.0,False,True,0,,True,False,False
 3150970,Party Madness,"Sep 24, 2025",0 - 20000,0,2.67,0,0,0,0,Payoff Games,"Devotion Interactive,Devotion Labs","Action,Casual,Indie",2025-09-24,2025,9,0,20000,10000.0,True,False,0,,False,False,True
 1602010,Persona 4 Arena Ultimax,"Mar 16, 2022",200000 - 500000,59,8.99,77,3461,526,985,"Arc System Works,ATLUS",SEGA,Action,2022-03-16,2022,3,200000,500000,350000.0,True,False,3987,0.8680712315023827,False,False,True
-1816370,Tape Recovery Simulator 96K DEMO,"Nov 20, 2023",0 - 0,0,0.0,0,0,0,0,CaffeineWithdrawalGames,,"Adventure,Indie,Simulation,Early Access",2023-11-20,2023,11,0,0,0.0,False,True,0,,False,False,True
+1816370,Tape Recovery Simulator 96K DEMO,"Nov 20, 2023",0 - 0,0,0.0,0,0,0,0,CaffeineWithdrawalGames,n/a,"Adventure,Indie,Simulation,Early Access",2023-11-20,2023,11,0,0,0.0,False,True,0,,False,False,True
 319050,Chaos Reborn,"Oct 26, 2015",100000 - 200000,4,2.49,85,846,275,273,Snapshot Games Inc.,Snapshot Games Inc.,"Indie,RPG,Strategy",2015-10-26,2015,10,100000,200000,150000.0,True,False,1121,0.7546833184656556,False,False,True
 2093050,Bakeborough,"Mar 28, 2023",0 - 20000,0,1.19,0,6,4,0,Marginalact,Marginalact,"Indie,RPG",2023-03-28,2023,3,0,20000,10000.0,True,False,10,,False,False,True
 2634770,Super RPS,"Feb 22, 2024",0 - 0,0,0.0,0,0,0,0,BlueExabyte,BlueExabyte,"Casual,Indie,Strategy",2024-02-22,2024,2,0,0,0.0,False,True,0,,False,False,True
@@ -117779,7 +117779,7 @@ AppID,Name,Release date,Estimated owners,Peak CCU,Price,Metacritic score,Positiv
 961040,Down to Hell,"Aug 30, 2019",0 - 20000,0,0.79,0,34,29,15,Red Dev Studio S.A.,"Ultimate Games S.A.,Red Dev Studio S.A.","Action,Indie,RPG",2019-08-30,2019,8,0,20000,10000.0,True,False,63,0.5396825396825397,False,False,True
 1319690,Freediving Hunter Spearfishing the World,"Jul 1, 2020",0 - 20000,0,19.99,0,9,2,0,Strongbox3d,Strongbox3d,"Action,Adventure,Indie,RPG,Simulation,Sports",2020-07-01,2020,7,0,20000,10000.0,True,False,11,,False,False,True
 250380,Knock-knock,"Oct 4, 2013",200000 - 500000,2,1.99,57,1668,250,198,Ice-Pick Lodge,Ice-Pick Lodge,"Adventure,Casual",2013-10-04,2013,10,200000,500000,350000.0,True,False,1918,0.8696558915537018,False,False,False
-2166190,Juan Sin Miedo,"Jan 8, 2023",0 - 20000,0,2.24,0,9,0,0,Scott Ian Ceja Lampkins,,"Action,Adventure,Indie",2023-01-08,2023,1,0,20000,10000.0,True,False,9,,False,False,True
+2166190,Juan Sin Miedo,"Jan 8, 2023",0 - 20000,0,2.24,0,9,0,0,Scott Ian Ceja Lampkins,N/A,"Action,Adventure,Indie",2023-01-08,2023,1,0,20000,10000.0,True,False,9,,False,False,True
 4089330,Starbrew Station,"Nov 30, 2025",0 - 0,0,0.0,0,0,0,0,Lost Rabbit Digital,Lost Rabbit Digital,"Casual,Indie,Free To Play",2025-11-30,2025,11,0,0,0.0,False,True,0,,False,False,True
 3597180,Graffism VR - Graffiti Simulator,"Sep 26, 2025",0 - 0,0,18.74,0,0,0,0,VRiteLabs,VRiteLabs,"Action,Casual,Simulation,Early Access",2025-09-26,2025,9,0,0,0.0,False,False,0,,False,False,True
 1163080,"The Cook, The Slasher and the Extractor","Nov 8, 2025",0 - 20000,0,5.84,0,0,0,0,wacho games,wacho games,"Action,Casual,Indie,Massively Multiplayer",2025-11-08,2025,11,0,20000,10000.0,True,False,0,,False,False,True
@@ -119328,7 +119328,7 @@ AppID,Name,Release date,Estimated owners,Peak CCU,Price,Metacritic score,Positiv
 4029540,Anima Shin Gun Playtest,"Sep 18, 2025",0 - 0,0,0.0,0,0,0,0,,,,2025-09-18,2025,9,0,0,0.0,False,True,0,,True,False,False
 94000,Dinner Date,"Mar 1, 2011",20000 - 50000,0,3.99,0,459,379,21,Stout Games,Stout Games,"Indie,Casual",2011-03-01,2011,3,20000,50000,35000.0,True,False,838,0.5477326968973747,False,False,False
 864600,Jade's Dungeon Descent,"Jul 6, 2018",0 - 20000,0,1.99,0,3,8,0,Loft Sky Entertainment Inc.,Loft Sky Entertainment Inc.,"Adventure,RPG",2018-07-06,2018,7,0,20000,10000.0,True,False,11,,False,False,True
-359370,Pirate's Life,"Apr 17, 2015",0 - 20000,0,4.99,0,24,42,0,Team Eyepatch,,"Simulation,Strategy",2015-04-17,2015,4,0,20000,10000.0,True,False,66,0.36363636363636365,False,False,True
+359370,Pirate's Life,"Apr 17, 2015",0 - 20000,0,4.99,0,24,42,0,Team Eyepatch,None,"Simulation,Strategy",2015-04-17,2015,4,0,20000,10000.0,True,False,66,0.36363636363636365,False,False,True
 1573430,Carnival and Girls,"Mar 30, 2021",0 - 20000,0,0.49,0,0,0,0,Kotovodk Studio,Kotovodk Studio,"Casual,Indie",2021-03-30,2021,3,0,20000,10000.0,True,False,0,,False,False,True
 2757230,Skyfish Rising,"Sep 27, 2024",0 - 0,0,0.0,0,0,0,0,Lambhalf,Lambhalf,"Action,Indie,Free To Play",2024-09-27,2024,9,0,0,0.0,False,True,0,,False,False,True
 3276070,Movavi Video Suite 2025  Steam Edition,"Dec 12, 2024",0 - 20000,20,60.49,0,13,6,0,Movavi,Movavi,"Animation & Modeling,Audio Production,Design & Illustration,Education,Software Training,Utilities,Video Production,Web Publishing",2024-12-12,2024,12,0,20000,10000.0,True,False,19,,False,True,False
@@ -120042,7 +120042,7 @@ AppID,Name,Release date,Estimated owners,Peak CCU,Price,Metacritic score,Positiv
 638850,Animallica,"Mar 5, 2022",20000 - 50000,0,4.99,0,635,268,153,Animallica Games Studio,,"Action,Adventure,Indie,Simulation",2022-03-05,2022,3,20000,50000,35000.0,True,False,903,0.7032115171650055,False,False,True
 2106450,Brave survivors,"Sep 30, 2022",20000 - 50000,0,2.99,0,44,13,0,blink,blink,"Action,Adventure,Casual,RPG",2022-09-30,2022,9,20000,50000,35000.0,True,False,57,0.7719298245614035,False,False,True
 597210,Bayou Island - Point and Click Adventure,"Feb 28, 2017",20000 - 50000,0,1.99,0,37,40,109,Andy Howard Games,Andy Howard Games,"Adventure,Casual,Indie",2017-02-28,2017,2,20000,50000,35000.0,True,False,77,0.4805194805194805,False,False,True
-547150,The Morgue Fissure Between Worlds,"Mar 30, 2017",0 - 20000,0,0.75,0,16,7,0,Zoltok's,,"Adventure,Indie",2017-03-30,2017,3,0,20000,10000.0,True,False,23,0.6956521739130435,False,False,True
+547150,The Morgue Fissure Between Worlds,"Mar 30, 2017",0 - 20000,0,0.75,0,16,7,0,Zoltok's,N/A,"Adventure,Indie",2017-03-30,2017,3,0,20000,10000.0,True,False,23,0.6956521739130435,False,False,True
 1578550,Aero Battle,"Mar 31, 2021",0 - 20000,0,0.89,0,8,11,0,Stas Paty9mkin,Piece Of Voxel,"Casual,Indie,Simulation",2021-03-31,2021,3,0,20000,10000.0,True,False,19,,False,False,True
 2431110,Furry Futanari Jigsaw 2,"Jul 17, 2023",0 - 20000,0,1.99,0,0,0,0,Black Hole,Black Hole,Casual,2023-07-17,2023,7,0,20000,10000.0,True,False,0,,False,False,True
 1394540,Niko and the Cubic Curse,"Sep 22, 2021",0 - 20000,0,4.99,0,4,1,0,Josh Rieg,Josh Rieg,"Action,Adventure,Indie",2021-09-22,2021,9,0,20000,10000.0,True,False,5,,False,False,True
@@ -121401,7 +121401,7 @@ AppID,Name,Release date,Estimated owners,Peak CCU,Price,Metacritic score,Positiv
 2242620,Eight Winds,"Nov 30, 2023",0 - 0,0,0.0,0,0,0,0,eightwindsgame,eightwindsgame,"Action,Strategy,Free To Play,Early Access",2023-11-30,2023,11,0,0,0.0,False,True,0,,False,False,True
 1401400,Lovecraft's Untold Stories 2,"Sep 13, 2022",0 - 20000,0,3.99,56,60,89,428,LLC Blini Games,Fulqrum Publishing,"Action,Indie,RPG",2022-09-13,2022,9,0,20000,10000.0,True,False,149,0.40268456375838924,False,False,True
 693960,Just Ride：Apparent Horizon 狂飙：极限视界,"May 29, 2019",0 - 20000,0,19.99,0,137,51,58,Horus Games,"Horus Games,Cheese Games","Action,Adventure,Indie,Racing,RPG,Simulation",2019-05-29,2019,5,0,20000,10000.0,True,False,188,0.7287234042553191,False,False,True
-727280,Scrap,"Oct 18, 2017",50000 - 100000,0,0.0,0,36,36,22,Top Shelf Studios,,"Action,Free To Play,Indie",2017-10-18,2017,10,50000,100000,75000.0,True,True,72,0.5,False,False,True
+727280,Scrap,"Oct 18, 2017",50000 - 100000,0,0.0,0,36,36,22,Top Shelf Studios,None,"Action,Free To Play,Indie",2017-10-18,2017,10,50000,100000,75000.0,True,True,72,0.5,False,False,True
 1626140,DEKONSTRUKT,"Jul 13, 2021",0 - 20000,0,1.99,0,5,3,0,MASTERBASTION,MASTERBASTION,"Adventure,Indie",2021-07-13,2021,7,0,20000,10000.0,True,False,8,,False,False,True
 3355910,Help The Dog,"Dec 4, 2024",0 - 20000,0,3.49,0,0,0,0,Taranau Aliaksei,Taranau Aliaksei,"Casual,Indie",2024-12-04,2024,12,0,20000,10000.0,True,False,0,,False,False,True
 1912700,3D PUZZLE - Wood House,"Mar 4, 2022",0 - 20000,0,199.99,0,13,21,0,PUZZLE Games,Hede,"Action,Adventure,Casual,Indie,Simulation",2022-03-04,2022,3,0,20000,10000.0,True,False,34,0.38235294117647056,False,False,True
@@ -121472,7 +121472,7 @@ AppID,Name,Release date,Estimated owners,Peak CCU,Price,Metacritic score,Positiv
 2144880,Tribute Playtest,"Sep 12, 2022",0 - 0,0,0.0,0,0,0,0,,,,2022-09-12,2022,9,0,0,0.0,False,True,0,,True,False,False
 392920,Arvale,"Aug 14, 2015",50000 - 100000,0,0.99,0,84,36,155,Jaybot7,Aldorlea Games,"Adventure,Casual,Indie,RPG",2015-08-14,2015,8,50000,100000,75000.0,True,False,120,0.7,False,False,True
 2276460,BoomSweeper VR,"Jan 27, 2023",0 - 20000,0,1.99,0,0,0,0,Pleasant Hill Studio,Pleasant Hill Studio,Casual,2023-01-27,2023,1,0,20000,10000.0,True,False,0,,False,False,True
-1209750,FlowState,"Feb 28, 2020",20000 - 50000,2,0.0,0,108,23,0,"Timothy Ichiyasu,Joshua Rice",,"Free To Play,Racing,Simulation,Sports,Early Access",2020-02-28,2020,2,20000,50000,35000.0,True,True,131,0.8244274809160306,False,False,True
+1209750,FlowState,"Feb 28, 2020",20000 - 50000,2,0.0,0,108,23,0,"Timothy Ichiyasu,Joshua Rice",None,"Free To Play,Racing,Simulation,Sports,Early Access",2020-02-28,2020,2,20000,50000,35000.0,True,True,131,0.8244274809160306,False,False,True
 1063710,Tubetastic: World Splashfest,"Apr 1, 2020",0 - 20000,0,3.99,0,14,1,0,Super Goodwin,Super Goodwin,"Action,Indie",2020-04-01,2020,4,0,20000,10000.0,True,False,15,,False,False,True
 363130,Toukiden: Kiwami,"Jun 25, 2015",50000 - 100000,0,59.99,0,886,410,1586,"KOEI TECMO GAMES CO., LTD.","KOEI TECMO GAMES CO., LTD.",Action,2015-06-25,2015,6,50000,100000,75000.0,True,False,1296,0.683641975308642,False,False,True
 2857070,Tales of Lost Ages Vol 1.,"Oct 28, 2024",0 - 20000,0,5.99,0,5,0,0,Renegade Sector Games,Renegade Sector Games,"Action,Adventure",2024-10-28,2024,10,0,20000,10000.0,True,False,5,,False,False,True
@@ -123390,7 +123390,7 @@ AppID,Name,Release date,Estimated owners,Peak CCU,Price,Metacritic score,Positiv
 4201810,P0: Byte-Sized Brilliance,"Jan 20, 2026",0 - 0,0,6.39,0,0,0,0,"Deadbolt Interactive,Perp Games",Perp Games,"Casual,Indie,Simulation",2026-01-20,2026,1,0,0,0.0,False,False,0,,False,False,False
 4288760,소원 : 두 개의 그림자,"Jan 21, 2026",0 - 0,0,6.99,0,0,0,0,oneofexp,oneofexp,"Casual,Indie",2026-01-21,2026,1,0,0,0.0,False,False,0,,False,False,False
 3223510,Fishing Mega-Game,"Jan 21, 2026",0 - 0,0,4.49,0,0,0,0,Peep,Peep,"Action,Casual,Indie",2026-01-21,2026,1,0,0,0.0,False,False,0,,False,False,False
-3565900,Running Horror,"Jan 20, 2026",0 - 0,0,0.0,0,0,0,0,Amorphous Arts,,"Action,Indie,Free To Play",2026-01-20,2026,1,0,0,0.0,False,True,0,,False,False,False
+3565900,Running Horror,"Jan 20, 2026",0 - 0,0,0.0,0,0,0,0,Amorphous Arts,N/A,"Action,Indie,Free To Play",2026-01-20,2026,1,0,0,0.0,False,True,0,,False,False,False
 4166120,PUPAI,"Jan 20, 2026",0 - 0,0,10.39,0,0,0,0,ThunderBanana,ThunderBanana,"Casual,Indie,Strategy,Early Access",2026-01-20,2026,1,0,0,0.0,False,False,0,,False,False,False
 3830770,Bug Bane Survivors,"Jan 21, 2026",0 - 0,0,2.59,0,0,0,0,The Cipher Ink.,"The Cipher Ink.,Vsaire Games","Action,Adventure,Casual,Indie,RPG,Early Access",2026-01-21,2026,1,0,0,0.0,False,False,0,,False,False,False
 4245760,Dino Quest,"Jan 19, 2026",0 - 0,0,4.24,0,0,0,0,TPG Tecnologia,Tapps Games,"Adventure,Casual,Indie",2026-01-19,2026,1,0,0,0.0,False,False,0,,False,False,False
@@ -123531,7 +123531,7 @@ AppID,Name,Release date,Estimated owners,Peak CCU,Price,Metacritic score,Positiv
 3655790,Blood Country,"Jan 23, 2026",0 - 0,0,5.59,0,0,0,0,Pirate Dog Games,Pirate Dog Games,Action,2026-01-23,2026,1,0,0,0.0,False,False,0,,False,False,False
 3026300,Dragon Puncher,"Jan 23, 2026",0 - 0,0,5.39,0,0,0,0,VITAMIN,VITAMIN,"Action,Indie",2026-01-23,2026,1,0,0,0.0,False,False,0,,False,False,False
 4291950,Isla Paradiso,"Jan 22, 2026",0 - 0,0,14.99,0,0,0,0,Paradiso Studio,Paradiso Studio,"Indie,Simulation,Strategy,Early Access",2026-01-22,2026,1,0,0,0.0,False,False,0,,False,False,False
-4236930,CodeWar Kingdom,"Jan 23, 2026",0 - 0,0,8.09,0,0,0,0,,,"Indie,Simulation,Strategy",2026-01-23,2026,1,0,0,0.0,False,False,0,,False,False,False
+4236930,CodeWar Kingdom,"Jan 23, 2026",0 - 0,0,8.09,0,0,0,0,NULL,NULL,"Indie,Simulation,Strategy",2026-01-23,2026,1,0,0,0.0,False,False,0,,False,False,False
 4027360,Farming Pets,"Jan 22, 2026",0 - 0,0,1.69,0,0,0,0,强酸工作室,强酸工作室,"Casual,Indie,RPG,Strategy",2026-01-22,2026,1,0,0,0.0,False,False,0,,False,False,False
 3459150,The Fortress,"Jan 22, 2026",0 - 0,0,6.29,0,0,0,0,Baryonyx Games,"Baryonyx Games,Stratos Gaming","Adventure,Indie,RPG",2026-01-22,2026,1,0,0,0.0,False,False,0,,False,False,False
 4178380,Unguided Order,"Jan 22, 2026",0 - 0,0,11.69,0,0,0,0,MFC-Maker,MFC-Maker,"Indie,Strategy,Early Access",2026-01-22,2026,1,0,0,0.0,False,False,0,,False,False,False
@@ -124918,7 +124918,7 @@ AppID,Name,Release date,Estimated owners,Peak CCU,Price,Metacritic score,Positiv
 4379250,Valentine's Day Bikini Femdom,"Feb 17, 2026",0 - 0,0,0.99,0,0,0,0,Bully Revenge Studios,Bully Revenge Studios,"Indie,Simulation",2026-02-17,2026,2,0,0,0.0,False,False,0,,False,False,False
 4376430,Arena of Trials,"Feb 14, 2026",0 - 0,0,3.89,0,0,0,0,Bell Studio,Bell Studio,"Action,Adventure,Casual,Indie",2026-02-14,2026,2,0,0,0.0,False,False,0,,False,False,False
 3841430,Chaos Constructors,"Feb 16, 2026",0 - 0,0,5.99,0,0,0,0,"Oğuz Furkan Yaprak,İbrahim Anapali",Leafian Games,"Action,Casual,Indie,Early Access",2026-02-16,2026,2,0,0,0.0,False,False,0,,False,False,False
-4307980,Galactic Rumble,"Feb 16, 2026",0 - 0,0,3.99,0,0,0,0,Dragon Wings Studios,,"Action,Casual,Indie",2026-02-16,2026,2,0,0,0.0,False,False,0,,False,False,False
+4307980,Galactic Rumble,"Feb 16, 2026",0 - 0,0,3.99,0,0,0,0,Dragon Wings Studios,None,"Action,Casual,Indie",2026-02-16,2026,2,0,0,0.0,False,False,0,,False,False,False
 4127810,Glory Survivor,"Feb 17, 2026",0 - 0,0,4.24,0,0,0,0,Cocidoware,Cocidoware,"Action,Casual,Indie",2026-02-17,2026,2,0,0,0.0,False,False,0,,False,False,False
 3854940,Ling and the Corrupted Hollow,"Feb 17, 2026",0 - 0,0,0.0,0,0,0,0,"SMU Guildhall,Cohort 34",SMU Guildhall,"Adventure,Indie,Free To Play",2026-02-17,2026,2,0,0,0.0,False,True,0,,False,False,False
 4311030,"After Donating 10 Million Dollars to My Favorite Vtuber Agency, I Ended Up With a Private Creampie Harem","Feb 16, 2026",0 - 0,0,18.99,0,0,0,0,アトリエすえ,アトリエすえ,"Adventure,Casual,Indie,RPG",2026-02-16,2026,2,0,0,0.0,False,False,0,,False,False,False

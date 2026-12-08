@@ -30,7 +30,9 @@ def load_raw():
         header = next(csv.reader(f))
     cols = header[:7] + ["Discount", "DLC count"] + header[8:]
     assert len(cols) == 40, len(cols)
-    return pd.read_csv(RAW_CSV, names=cols, header=0, usecols=USE, low_memory=False)
+    # only truly empty cells count as missing; "None" or "NA" can be real text
+    return pd.read_csv(RAW_CSV, names=cols, header=0, usecols=USE, low_memory=False,
+                    keep_default_na=False, na_values=[""])
 
 
 def genre_type(g):
