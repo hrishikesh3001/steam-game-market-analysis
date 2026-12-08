@@ -66,6 +66,7 @@ python python/02_load_to_mysql.py
 - **Scope Filtering:** Removed `8,290` empty store pages (missing developer, publisher, genre, reviews, and owners) as well as non-game software and video content, leaving **`111,101` games in scope**.
 - **Exploded Genres:** Multi-value genre lists were exploded into a normalized `game_genres` bridge table. Out of 33 distinct values, only **9 are true game genres**; the rest are storefront labels (`Indie`, `Free To Play`, `Early Access`), content warnings, or software/video categories. Games carry an average of `2.9` labels, so genre-level aggregations overlap across titles.
 - **Tags Excluded:** User tags are omitted because roughly one-third of titles have none.
+- **Names.** One game has no name in the raw data; it is labelled "Unknown".
 
 ---
 
