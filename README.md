@@ -77,8 +77,8 @@ python python/02_load_to_mysql.py
 - [x] **Step 2: Profile and clean the data.** Checked the raw file before loading it and found the CSV header had 39 columns while every row had 40, which silently shifts values. Fixed it with explicit column names, parsed dates and owner ranges, set the scope rules, split genres into a separate table, and wrote `python/01_clean_data.py` so the cleaning can be re-run from the raw file.
 - [x] **Step 3: Design the database and load the data.** Wrote the `steam_market` schema (`games`, `genres`, `game_genres`) in `sql/01_schema.sql` and loaded the cleaned data with `python/02_load_to_mysql.py`. Row counts in MySQL match the Python counts.
 - [x] **Step 4: Define metrics and write the analysis queries.** Built the `v_games` view in `sql/02_views.sql` with the studio type rule and price bands, then wrote queries on release timing, price, genre saturation and indie vs established publishers in `sql/03_analysis_queries.sql`.
-- [ ] **Step 5: Export the modelled data** for Excel and Power BI.
-- [ ] **Step 6: Statistical checks in Python.** Distributions and correlations, plus a re-run of the price, genre and studio comparisons on a single group of release years to rule out an age effect.
+- [x] **Step 5: Export the modelled data** for Excel and Power BI.
+- [x] **Step 6: Statistical checks in Python.** Distributions and correlations, plus a re-run of the price, genre and studio comparisons on a single group of release years to rule out an age effect.
 - [ ] **Step 7: Excel reconciliation.** Pivot tables that cross-check the key SQL figures.
 - [ ] **Step 8: Power BI dashboard.** Five pages with year, genre and price band slicers.
 - [ ] **Step 9: Findings and presentation.** Written insights, limitations and the final deck.
