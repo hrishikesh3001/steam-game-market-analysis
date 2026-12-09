@@ -67,6 +67,7 @@ python python/02_load_to_mysql.py
 - **Exploded Genres:** Multi-value genre lists were exploded into a normalized `game_genres` bridge table. Out of 33 distinct values, only **9 are true game genres**; the rest are storefront labels (`Indie`, `Free To Play`, `Early Access`), content warnings, or software/video categories. Games carry an average of `2.9` labels, so genre-level aggregations overlap across titles.
 - **Tags Excluded:** User tags are omitted because roughly one-third of titles have none.
 - **Names.** One game has no name in the raw data; it is labelled "Unknown".
+- **Studio type.** "Indie" means the publisher has 5 or fewer in-scope games; "established" means 6 or more. Title count measures volume, not company size, so a large company with few Steam titles looks indie. Games with no publisher are left out of the comparison.
 
 ---
 
