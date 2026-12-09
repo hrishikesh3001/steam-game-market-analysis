@@ -79,7 +79,7 @@ python python/02_load_to_mysql.py
 - [x] **Step 4: Define metrics and write the analysis queries.** Built the `v_games` view in `sql/02_views.sql` with the studio type rule and price bands, then wrote queries on release timing, price, genre saturation and indie vs established publishers in `sql/03_analysis_queries.sql`.
 - [x] **Step 5: Export the modelled data** for Excel and Power BI.
 - [x] **Step 6: Statistical checks in Python.** Distributions and correlations, plus a re-run of the price, genre and studio comparisons on a single group of release years to rule out an age effect.
-- [ ] **Step 7: Excel reconciliation.** Pivot tables that cross-check the key SQL figures.
+- [x] **Step 7: Excel cross-check.** Pivot tables in `excel/steam_kpi_check.xlsx` that rebuild the key SQL figures from the same data.
 - [ ] **Step 8: Power BI dashboard.** Five pages with year, genre and price band slicers.
 - [ ] **Step 9: Findings and presentation.** Written insights, limitations and the final deck.
 - [ ] **Step 10: Final checks and repo cleanup.** Compare numbers across SQL, Excel and Power BI, and finish the documentation.
