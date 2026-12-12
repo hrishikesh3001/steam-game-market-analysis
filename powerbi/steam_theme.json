@@ -1,0 +1,30 @@
+{
+  "name": "Steam dark",
+  "dataColors": [
+    "#22B8CF",
+    "#2DBFA3",
+    "#F5B942",
+    "#8B7CF6",
+    "#F06A8D",
+    "#5B8DEF",
+    "#9AA7B8",
+    "#E8793A"
+  ],
+  "foreground": "#FFFFFF",
+  "background": "#1B2636",
+  "tableAccent": "#22B8CF",
+  "textClasses": {
+    "callout": { "fontFace": "Segoe UI", "fontSize": 28, "color": "#FFFFFF" },
+    "title": { "fontFace": "Segoe UI", "fontSize": 14, "color": "#FFFFFF" },
+    "header": { "fontFace": "Segoe UI", "fontSize": 12, "color": "#C9D3E0" },
+    "label": { "fontFace": "Segoe UI", "fontSize": 10, "color": "#9AA7B8" }
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [{ "show": false }],
+        "border": [{ "show": false }]
+      }
+    }
+  }
+}

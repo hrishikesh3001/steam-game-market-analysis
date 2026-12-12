@@ -80,6 +80,6 @@ python python/02_load_to_mysql.py
 - [x] **Step 5: Export the modelled data** for Excel and Power BI.
 - [x] **Step 6: Statistical checks in Python.** Distributions and correlations, plus a re-run of the price, genre and studio comparisons on a single group of release years to rule out an age effect.
 - [x] **Step 7: Excel cross-check.** Pivot tables in `excel/steam_kpi_check.xlsx` that rebuild the key SQL figures from the same data.
-- [ ] **Step 8: Power BI dashboard.** Five pages with year, genre and price band slicers.
-- [ ] **Step 9: Findings and presentation.** Written insights, limitations and the final deck.
-- [ ] **Step 10: Final checks and repo cleanup.** Compare numbers across SQL, Excel and Power BI, and finish the documentation.
+- [x] **Step 8: Power BI dashboard.** Five pages with year, genre and price band slicers.
+- [x] **Step 9: Findings and presentation.** Written insights, limitations and the final deck.
+- [x] **Step 10: Final checks and repo cleanup.** Compare numbers across SQL, Excel and Power BI, and finish the documentation.
